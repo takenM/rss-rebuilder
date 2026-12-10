@@ -14,7 +14,7 @@ https://www.tbs.co.jp/radio/podcast/en.html
 制作：TBSラジオ
 TBS Podcast：https://www.tbsradio.jp/podcast/</description>
     <image>
-      <url>https://megaphone-images.spotifycdn.com/podcasts/bd515f3a-da9c-11ed-b35a-9fb7e1978946/image/50a7b363a2e3ddad1df9f44d7f5bb451.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</url>
+      <url>https://megaphone-images.spotifycdn.com/podcasts/bd515f3a-da9c-11ed-b35a-9fb7e1978946/image/50a7b363a2e3ddad1df9f44d7f5bb451.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</url>
       <title>空気階段の踊り場</title>
       <link>https://www.tbsradio.jp/odoriba/</link>
     </image>
@@ -36,9 +36,26 @@ TBS Podcast：https://www.tbsradio.jp/podcast/</itunes:summary>
       <itunes:name>TBS RADIO</itunes:name>
       <itunes:email>tbsrpodcast@gmail.com</itunes:email>
     </itunes:owner>
-    <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/bd515f3a-da9c-11ed-b35a-9fb7e1978946/image/50a7b363a2e3ddad1df9f44d7f5bb451.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+    <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/bd515f3a-da9c-11ed-b35a-9fb7e1978946/image/50a7b363a2e3ddad1df9f44d7f5bb451.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
     <itunes:category text="Comedy">
     </itunes:category>
+    <item>
+      <title>#503【アフタートーク】頑固おやじの店には行きたくない</title>
+      <description>航空会社の素晴らしい保証／頑固おやじ情報／コーナー「教えて！先生～コットン・ニシムーの生態」
+Learn more about your ad choices. Visit podcastchoices.com/adchoices</description>
+      <pubDate>Mon, 07 Dec 2026 16:00:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>TBS RADIO</itunes:author>
+      <itunes:subtitle />
+      <itunes:summary>航空会社の素晴らしい保証／頑固おやじ情報／コーナー「教えて！先生～コットン・ニシムーの生態」
+Learn more about your ad choices. Visit podcastchoices.com/adchoices</itunes:summary>
+      <content:encoded>
+        &lt;p&gt;航空会社の素晴らしい保証／頑固おやじ情報／コーナー「教えて！先生～コットン・ニシムーの生態」&lt;/p&gt;&lt;p&gt; &lt;/p&gt;&lt;p&gt;Learn more about your ad choices. Visit &lt;a href="https://podcastchoices.com/adchoices"&gt;podcastchoices.com/adchoices&lt;/a&gt;&lt;/p&gt;
+      </content:encoded>
+      <itunes:duration>1620</itunes:duration>
+      <guid isPermaLink="false">9a338e46-f4b1-11f1-9796-e38503d84e31</guid>
+      <enclosure url="https://pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/TBS5411853987.mp3" length="0" type="audio/mpeg" />
+    </item>
     <item>
       <title>#502【アフタートーク】さすがにおじすぎるメール</title>
       <description>さすがにおじすぎるメール／頑固おやじメール／正解発表
@@ -3176,7 +3193,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 10 Apr 2023 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/bdc0cb7c-da9c-11ed-b0bc-a75d93854311/image/33061173-1671100206324-7efb6a22f15ad.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/bdc0cb7c-da9c-11ed-b0bc-a75d93854311/image/33061173-1671100206324-7efb6a22f15ad.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;「オールスター感謝祭」の入り時間が迫ってきたので、閉めジコリあるある&lt;/p&gt;</itunes:subtitle>
       <itunes:summary>「オールスター感謝祭」の入り時間が迫ってきたので、閉めジコリあるある
 Learn more about your ad choices. Visit podcastchoices.com/adchoices</itunes:summary>
@@ -3197,7 +3214,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 03 Apr 2023 18:00:52 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/bdd5d24c-da9c-11ed-b0bc-978c4efbe5af/image/33061173-1671100206324-7efb6a22f15ad.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/bdd5d24c-da9c-11ed-b0bc-978c4efbe5af/image/33061173-1671100206324-7efb6a22f15ad.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;広島の翌日／かたまりのＷＢＣ／閉めジコりあるある／このあと、日曜サンデー&lt;/p&gt;
 </itunes:subtitle>
       <itunes:summary>広島の翌日／かたまりのＷＢＣ／閉めジコりあるある／このあと、日曜サンデー
@@ -3221,7 +3238,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 27 Mar 2023 18:00:38 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/bdfcdb62-da9c-11ed-b0bc-d755d302cb87/image/33061173-1671100206324-7efb6a22f15ad.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/bdfcdb62-da9c-11ed-b0bc-d755d302cb87/image/33061173-1671100206324-7efb6a22f15ad.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;もぐらママへ／「カネカリダウト延長戦」～エンディングで繋がらなかったリスナー、大問題のリスナー、・・・／ロミジュリ近況&lt;/p&gt;
 </itunes:subtitle>
       <itunes:summary>もぐらママへ／「カネカリダウト延長戦」～エンディングで繋がらなかったリスナー、大問題のリスナー、・・・／ロミジュリ近況
@@ -3245,7 +3262,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 20 Mar 2023 18:00:24 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/be253a4e-da9c-11ed-b0bc-0b48839a2df5/image/33061173-1671100206324-7efb6a22f15ad.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/be253a4e-da9c-11ed-b0bc-0b48839a2df5/image/33061173-1671100206324-7efb6a22f15ad.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;踊り場ファミリー大活躍／聖地情報／大阪芸大の学校祭／「うんこしたくなる瞬間」&lt;/p&gt;
 </itunes:subtitle>
       <itunes:summary>踊り場ファミリー大活躍／聖地情報／大阪芸大の学校祭／「うんこしたくなる瞬間」
@@ -3269,7 +3286,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 13 Mar 2023 18:00:02 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/be50655c-da9c-11ed-b0bc-9ba4fc489e94/image/33061173-1671100206324-7efb6a22f15ad.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/be50655c-da9c-11ed-b0bc-9ba4fc489e94/image/33061173-1671100206324-7efb6a22f15ad.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;えー今回、本来でしたらね。アフタートークを配信する予定だったんですけども…、私鈴木もぐらの寝坊によりまして、えー録る時間が無くなってしまったため、えー、今回はこうした謝罪といったカタチで配信させて頂こうと思います。えー、次からはですね、心を入れ替えまして、二度とこのようなことがないように、日々生活をしていこうと思います。では、来週も聴いてください、ありがとうございました。&lt;/p&gt;
 </itunes:subtitle>
       <itunes:summary>えー今回、本来でしたらね。アフタートークを配信する予定だったんですけども…、私鈴木もぐらの寝坊によりまして、えー録る時間が無くなってしまったため、えー、今回はこうした謝罪といったカタチで配信させて頂こうと思います。えー、次からはですね、心を入れ替えまして、二度とこのようなことがないように、日々生活をしていこうと思います。では、来週も聴いてください、ありがとうございました。
@@ -3293,7 +3310,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 06 Mar 2023 18:00:04 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/be7edd1a-da9c-11ed-b0bc-0f047b9da273/image/33061173-1671100206324-7efb6a22f15ad.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/be7edd1a-da9c-11ed-b0bc-0f047b9da273/image/33061173-1671100206324-7efb6a22f15ad.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;単独公演「無修正」旭市情報／年齢制限は？／ぶるぶるマシーン体験談／そいつどいつ松本竹馬、二次会大スベり事件&lt;/p&gt;
 </itunes:subtitle>
       <itunes:summary>単独公演「無修正」旭市情報／年齢制限は？／ぶるぶるマシーン体験談／そいつどいつ松本竹馬、二次会大スベり事件
@@ -3317,7 +3334,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 27 Feb 2023 18:00:51 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/bea7a20e-da9c-11ed-b0bc-fb95968ecf30/image/33061173-1671100206324-7efb6a22f15ad.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/bea7a20e-da9c-11ed-b0bc-fb95968ecf30/image/33061173-1671100206324-7efb6a22f15ad.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;新幹線に“のぞみ”がない／腹鳴り問題考察／「侵入者のコーナー」解決編&lt;/p&gt;
 </itunes:subtitle>
       <itunes:summary>新幹線に“のぞみ”がない／腹鳴り問題考察／「侵入者のコーナー」解決編
@@ -3341,7 +3358,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 20 Feb 2023 18:00:59 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/bed19910-da9c-11ed-b0bc-17f727b2e9b6/image/33061173-1671100206324-7efb6a22f15ad.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/bed19910-da9c-11ed-b0bc-17f727b2e9b6/image/33061173-1671100206324-7efb6a22f15ad.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;デブはジムに通いづらい／トニカクカワイイ／鹿児島でセスナ乗った／草彅剛さんサイコゥ情報／女子高生からのお願い／水川かたまりから有識者へ依頼&lt;/p&gt;
 </itunes:subtitle>
       <itunes:summary>デブはジムに通いづらい／トニカクカワイイ／鹿児島でセスナ乗った／草彅剛さんサイコゥ情報／女子高生からのお願い／水川かたまりから有識者へ依頼
@@ -3365,7 +3382,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 13 Feb 2023 18:00:44 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/befb0516-da9c-11ed-b0bc-5b8382f4c052/image/33061173-1671100206324-7efb6a22f15ad.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/befb0516-da9c-11ed-b0bc-5b8382f4c052/image/33061173-1671100206324-7efb6a22f15ad.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;ＤＪ ＫＯＯさんとツーマン／卒論なに書く？／キタノ映画の聖地&lt;/p&gt;
 </itunes:subtitle>
       <itunes:summary>ＤＪ ＫＯＯさんとツーマン／卒論なに書く？／キタノ映画の聖地
@@ -3389,7 +3406,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 06 Feb 2023 18:00:08 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/bf27ab70-da9c-11ed-b0bc-dff4922936fe/image/33061173-1671100206324-7efb6a22f15ad.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/bf27ab70-da9c-11ed-b0bc-dff4922936fe/image/33061173-1671100206324-7efb6a22f15ad.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;広島よしもとの社員さん・Ｏさん／つぶグミ／あのコーナーがまさかの／腹を鳴らしたのは誰だ？&lt;/p&gt;
 </itunes:subtitle>
       <itunes:summary>広島よしもとの社員さん・Ｏさん／つぶグミ／あのコーナーがまさかの／腹を鳴らしたのは誰だ？
@@ -3413,7 +3430,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 30 Jan 2023 18:00:10 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/bf51e0f2-da9c-11ed-b0bc-779a59f64c8c/image/33061173-1671100206324-7efb6a22f15ad.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/bf51e0f2-da9c-11ed-b0bc-779a59f64c8c/image/33061173-1671100206324-7efb6a22f15ad.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;離婚の理由を聞かれた時の対応／歯無しのグルメ／キタノ映画の撮影場所情報&lt;/p&gt;
 </itunes:subtitle>
       <itunes:summary>離婚の理由を聞かれた時の対応／歯無しのグルメ／キタノ映画の撮影場所情報
@@ -3441,7 +3458,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 23 Jan 2023 18:00:54 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/bf8a8a2e-da9c-11ed-b0bc-7346f3704111/image/33061173-1671100206324-7efb6a22f15ad.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/bf8a8a2e-da9c-11ed-b0bc-7346f3704111/image/33061173-1671100206324-7efb6a22f15ad.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;＜00:06～＞国際通りでのインタビュー未公開部分。キンヤさんの失敗談／&lt;/p&gt;
 &lt;p&gt;＜03:09～＞スナックで、ジーマーミ豆腐とヒラヤーチーを頂くヒゲ２人／&lt;/p&gt;
 &lt;p&gt;＜08:26～＞収録終了後、ステーキを食べた後の一服中のキモいトーク。もぐら・岡野・永井（作家）。予備のピンマイクをつけているのを忘れているため、オフのトークです。※虫が苦手な方はお気をつけください。気分を害する可能性があります。&lt;/p&gt;
@@ -3473,7 +3490,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 16 Jan 2023 18:00:24 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/bfb2ea6e-da9c-11ed-b0bc-5fc34d54d1f7/image/33061173-1671100206324-7efb6a22f15ad.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/bfb2ea6e-da9c-11ed-b0bc-5fc34d54d1f7/image/33061173-1671100206324-7efb6a22f15ad.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;LIVE STAND FUKUOKA／聖地巡礼したいもぐら&lt;/p&gt;
 </itunes:subtitle>
       <itunes:summary>LIVE STAND FUKUOKA／聖地巡礼したいもぐら
@@ -3497,7 +3514,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 09 Jan 2023 18:00:41 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/bfdc30fe-da9c-11ed-b0bc-639894d0e38a/image/33061173-1671100206324-7efb6a22f15ad.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/bfdc30fe-da9c-11ed-b0bc-639894d0e38a/image/33061173-1671100206324-7efb6a22f15ad.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;twtiterブロック／海外からの手紙／高校サッカー／「侵入者のコーナー」～解答編&lt;/p&gt;
 </itunes:subtitle>
       <itunes:summary>twtiterブロック／海外からの手紙／高校サッカー／「侵入者のコーナー」～解答編
@@ -3521,7 +3538,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 02 Jan 2023 18:00:36 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c005b848-da9c-11ed-b0bc-2380ecd8b557/image/33061173-1671100206324-7efb6a22f15ad.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c005b848-da9c-11ed-b0bc-2380ecd8b557/image/33061173-1671100206324-7efb6a22f15ad.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;池田はピーリング、ジャンボはゴッドハンド&lt;/p&gt;
 </itunes:subtitle>
       <itunes:summary>池田はピーリング、ジャンボはゴッドハンド
@@ -3545,7 +3562,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 26 Dec 2022 18:00:44 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c02d4df4-da9c-11ed-b0bc-4b31b7fc59d9/image/33061173-1671100206324-7efb6a22f15ad.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c02d4df4-da9c-11ed-b0bc-4b31b7fc59d9/image/33061173-1671100206324-7efb6a22f15ad.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;クズ芸人の現状／アンパチの子／ミニーちゃん&lt;/p&gt;
 </itunes:subtitle>
       <itunes:summary>クズ芸人の現状／アンパチの子／ミニーちゃん
@@ -3569,7 +3586,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 19 Dec 2022 18:00:39 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c0558364-da9c-11ed-b0bc-8f23a6d0f640/image/33061173-1671100206324-7efb6a22f15ad.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c0558364-da9c-11ed-b0bc-8f23a6d0f640/image/33061173-1671100206324-7efb6a22f15ad.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;かたまりＷ杯総評／高円寺伝説の男／街で声をかけられたら…／「侵入者のコーナー」&lt;/p&gt;
 </itunes:subtitle>
       <itunes:summary>かたまりＷ杯総評／高円寺伝説の男／街で声をかけられたら…／「侵入者のコーナー」
@@ -3593,7 +3610,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 12 Dec 2022 18:00:25 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c07d2b58-da9c-11ed-b0bc-9bcd5d389b80/image/151698a17e2c627b.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c07d2b58-da9c-11ed-b0bc-9bcd5d389b80/image/151698a17e2c627b.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;子供に声をかけられた時／ネズミ駆除リーダー／合言葉変更／踊り場ブレイキングダウン未公開&lt;/p&gt;
 </itunes:subtitle>
       <itunes:summary>子供に声をかけられた時／ネズミ駆除リーダー／合言葉変更／踊り場ブレイキングダウン未公開
@@ -3617,7 +3634,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 05 Dec 2022 18:00:48 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c0a56e6a-da9c-11ed-b0bc-c33cd81a55f0/image/151698a17e2c627b.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c0a56e6a-da9c-11ed-b0bc-c33cd81a55f0/image/151698a17e2c627b.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;かたまりＦＣ始動！&lt;/p&gt;
 </itunes:subtitle>
       <itunes:summary>かたまりＦＣ始動！
@@ -3641,7 +3658,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 28 Nov 2022 18:01:02 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c0cd1dac-da9c-11ed-b0bc-7b5c6eec0e47/image/151698a17e2c627b.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c0cd1dac-da9c-11ed-b0bc-7b5c6eec0e47/image/151698a17e2c627b.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;収録後、爆笑問題さんとの雑誌対談が控えていたためアフタートークが収録出来ませんでした。代わりに、10月末に収録したものの時間の都合で入りきらなかった「4:44のコーナー」をお聴きください。&lt;/p&gt;
 </itunes:subtitle>
       <itunes:summary>収録後、爆笑問題さんとの雑誌対談が控えていたためアフタートークが収録出来ませんでした。代わりに、10月末に収録したものの時間の都合で入りきらなかった「4:44のコーナー」をお聴きください。
@@ -3665,7 +3682,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 21 Nov 2022 18:00:22 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c0f5f916-da9c-11ed-b0bc-37a58a82db2e/image/151698a17e2c627b.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c0f5f916-da9c-11ed-b0bc-37a58a82db2e/image/151698a17e2c627b.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;ドラフトコント／海外からの手紙／かたまりCanCamで浮気&lt;/p&gt;
 </itunes:subtitle>
       <itunes:summary>ドラフトコント／海外からの手紙／かたまりCanCamで浮気
@@ -3689,7 +3706,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 14 Nov 2022 18:00:37 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c120ca06-da9c-11ed-b0bc-ab39108c7c2d/image/151698a17e2c627b.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c120ca06-da9c-11ed-b0bc-ab39108c7c2d/image/151698a17e2c627b.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;韓国からの手紙／パイパン村を作ろう／ランチに誘うシナデクロ&lt;/p&gt;
 </itunes:subtitle>
       <itunes:summary>韓国からの手紙／パイパン村を作ろう／ランチに誘うシナデクロ
@@ -3713,7 +3730,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 07 Nov 2022 18:00:27 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c1485abc-da9c-11ed-b0bc-8f9d4d1c583c/image/151698a17e2c627b.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c1485abc-da9c-11ed-b0bc-8f9d4d1c583c/image/151698a17e2c627b.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;かたまりＦＣお知らせ／Ｗ杯予想／勉強の日々／流行語大賞／ピチピチのプランナー&lt;/p&gt;
 </itunes:subtitle>
       <itunes:summary>かたまりＦＣお知らせ／Ｗ杯予想／勉強の日々／流行語大賞／ピチピチのプランナー
@@ -3737,7 +3754,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 31 Oct 2022 18:01:29 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c1713fae-da9c-11ed-b0bc-a37c85cb0663/image/151698a17e2c627b.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c1713fae-da9c-11ed-b0bc-a37c85cb0663/image/151698a17e2c627b.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;勝手にやった方のプロポーズ／ドッキリの裏側／世界のギャンブル情報／借金ニキの恋愛事情&lt;/p&gt;
 </itunes:subtitle>
       <itunes:summary>勝手にやった方のプロポーズ／ドッキリの裏側／世界のギャンブル情報／借金ニキの恋愛事情
@@ -3760,7 +3777,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 24 Oct 2022 18:02:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c19b2c7e-da9c-11ed-b0bc-5b90dddd9875/image/3f2f3763cde0b8d4.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c19b2c7e-da9c-11ed-b0bc-5b90dddd9875/image/3f2f3763cde0b8d4.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>軟骨情報／学園祭は楽しい／コットン西村ニキ
 </itunes:subtitle>
       <itunes:summary>軟骨情報／学園祭は楽しい／コットン西村ニキ
@@ -3782,7 +3799,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 17 Oct 2022 19:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c1c6e03a-da9c-11ed-b0bc-a3b525797e85/image/d2c698e1a5666c5a.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c1c6e03a-da9c-11ed-b0bc-a3b525797e85/image/d2c698e1a5666c5a.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>アド街で高円寺特集／エザキさん８位／会社を辞める最終日のシナデクロ</itunes:subtitle>
       <itunes:summary>アド街で高円寺特集／エザキさん８位／会社を辞める最終日のシナデクロ
 Learn more about your ad choices. Visit podcastchoices.com/adchoices</itunes:summary>
@@ -3802,7 +3819,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 10 Oct 2022 20:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c1ef8f8a-da9c-11ed-b0bc-534706893744/image/7eb66e2169d4a4f0.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c1ef8f8a-da9c-11ed-b0bc-534706893744/image/7eb66e2169d4a4f0.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>ＴＢＳのシャワー室／パイパンワークマン／シーズン２が始まっていたシナデクロ</itunes:subtitle>
       <itunes:summary>ＴＢＳのシャワー室／パイパンワークマン／シーズン２が始まっていたシナデクロ
 Learn more about your ad choices. Visit podcastchoices.com/adchoices</itunes:summary>
@@ -3822,7 +3839,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 03 Oct 2022 18:01:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c2188b4c-da9c-11ed-b0bc-8bf1b858ecd5/image/4d90c81018a0d123.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c2188b4c-da9c-11ed-b0bc-8bf1b858ecd5/image/4d90c81018a0d123.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>オールスター感謝祭本番前に収録／地方出身の大学生／パイパンワークマン
 </itunes:subtitle>
       <itunes:summary>オールスター感謝祭本番前に収録／地方出身の大学生／パイパンワークマン
@@ -3844,7 +3861,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 26 Sep 2022 18:01:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c24902cc-da9c-11ed-b0bc-3b93ef2cb04d/image/4f846da9a5895f83.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c24902cc-da9c-11ed-b0bc-3b93ef2cb04d/image/4f846da9a5895f83.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>大津さんとシーシャ／パイパンヴィレッジを作ろう
 </itunes:subtitle>
       <itunes:summary>大津さんとシーシャ／パイパンヴィレッジを作ろう
@@ -3866,7 +3883,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 19 Sep 2022 20:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c2755b1a-da9c-11ed-b0bc-ffb0a659df60/image/beff4540f1740ba6.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c2755b1a-da9c-11ed-b0bc-ffb0a659df60/image/beff4540f1740ba6.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>ジュリエットとの近況／大晦日パチンコやりたい／１文字ずつ増やしていくしりとり</itunes:subtitle>
       <itunes:summary>ジュリエットとの近況／大晦日パチンコやりたい／１文字ずつ増やしていくしりとり
 Learn more about your ad choices. Visit podcastchoices.com/adchoices</itunes:summary>
@@ -3886,7 +3903,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 12 Sep 2022 21:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c29e8c9c-da9c-11ed-b0bc-035212bca06e/image/338ae2647043ddb0.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c29e8c9c-da9c-11ed-b0bc-035212bca06e/image/338ae2647043ddb0.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>単独ライブ&amp;フジテレビ特番出演後の収録／パイパンワークマン／速報メール／成功するまで・・・</itunes:subtitle>
       <itunes:summary>単独ライブ&amp;フジテレビ特番出演後の収録／パイパンワークマン／速報メール／成功するまで・・・
 Learn more about your ad choices. Visit podcastchoices.com/adchoices</itunes:summary>
@@ -3906,7 +3923,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 05 Sep 2022 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c2c7f85c-da9c-11ed-b0bc-dbd3366a7778/image/6d57902f5ddd6ea0.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c2c7f85c-da9c-11ed-b0bc-dbd3366a7778/image/6d57902f5ddd6ea0.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>酒のツマミになる話に出演／松本さんツイートの真意／パイパンワークマン／侵入者のコーナー
 </itunes:subtitle>
       <itunes:summary>酒のツマミになる話に出演／松本さんツイートの真意／パイパンワークマン／侵入者のコーナー
@@ -3928,7 +3945,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 29 Aug 2022 21:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c2f1f1ac-da9c-11ed-b0bc-53bdab507955/image/17a21deea0dff15e.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c2f1f1ac-da9c-11ed-b0bc-53bdab507955/image/17a21deea0dff15e.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>芸人の本名／踊り場婚／パイパンワークマン／「侵入者のコーナー」~解決編</itunes:subtitle>
       <itunes:summary>芸人の本名／踊り場婚／パイパンワークマン／「侵入者のコーナー」~解決編
 Learn more about your ad choices. Visit podcastchoices.com/adchoices</itunes:summary>
@@ -3948,7 +3965,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 22 Aug 2022 21:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c31c9dbc-da9c-11ed-b0bc-dba353cf5d4f/image/2897462c93ca8924.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c31c9dbc-da9c-11ed-b0bc-dba353cf5d4f/image/2897462c93ca8924.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>ライブスタンド／「侵入者のコーナー」~謎すぎる侵入者</itunes:subtitle>
       <itunes:summary>ライブスタンド／「侵入者のコーナー」~謎すぎる侵入者
 Learn more about your ad choices. Visit podcastchoices.com/adchoices</itunes:summary>
@@ -3968,7 +3985,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 15 Aug 2022 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c35c7e50-da9c-11ed-b0bc-1f04c2afee9a/image/96db2326eb8dcdae.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c35c7e50-da9c-11ed-b0bc-1f04c2afee9a/image/96db2326eb8dcdae.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>生放送終了後のアフタートーク／王様のブランチ／セルティックでサイコゥ！×３／千葉県の教師
 </itunes:subtitle>
       <itunes:summary>生放送終了後のアフタートーク／王様のブランチ／セルティックでサイコゥ！×３／千葉県の教師
@@ -3990,7 +4007,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 08 Aug 2022 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c3858994-da9c-11ed-b0bc-473aea328087/image/2dcc831c0ae554e8.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c3858994-da9c-11ed-b0bc-473aea328087/image/2dcc831c0ae554e8.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>GLAY・TAKUROさんが「fart」を観た疑惑。空気階段との共通点を見つけたリスナーがいました。※急遽入った収録のため、スケジュールの都合上アフタートークめちゃくちゃ短いです。
 </itunes:subtitle>
       <itunes:summary>GLAY・TAKUROさんが「fart」を観た疑惑。空気階段との共通点を見つけたリスナーがいました。※急遽入った収録のため、スケジュールの都合上アフタートークめちゃくちゃ短いです。
@@ -4012,7 +4029,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 01 Aug 2022 21:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c39bffda-da9c-11ed-b0bc-63d7620bfe71/image/e924095082b787d8.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c39bffda-da9c-11ed-b0bc-63d7620bfe71/image/e924095082b787d8.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>股関節の手術で１か月間お休みすることになったもぐら。かたまりはどうする？</itunes:subtitle>
       <itunes:summary>股関節の手術で１か月間お休みすることになったもぐら。かたまりはどうする？
 Learn more about your ad choices. Visit podcastchoices.com/adchoices</itunes:summary>
@@ -4032,7 +4049,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 25 Jul 2022 21:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c3c71364-da9c-11ed-b0bc-97af87300a39/image/007b603ee07f2bcb.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c3c71364-da9c-11ed-b0bc-97af87300a39/image/007b603ee07f2bcb.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>サカつくについて／ＤＶＤ発売イベント／世界陸上</itunes:subtitle>
       <itunes:summary>サカつくについて／ＤＶＤ発売イベント／世界陸上
 Learn more about your ad choices. Visit podcastchoices.com/adchoices</itunes:summary>
@@ -4052,7 +4069,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 18 Jul 2022 21:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c3f21d70-da9c-11ed-b0bc-37431a69aeb8/image/c9fbf3d43e37d38c.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c3f21d70-da9c-11ed-b0bc-37431a69aeb8/image/c9fbf3d43e37d38c.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>踊り場出張版ｉｎイノマーロックフェスティバルとしてお送りした今回。たくさんのロックスターが来てくれましたが、アフタートークでは楽屋近くにいた上出遼平さんをお迎えしました。元テレビマンで現ニートの上出さんとイノマーさんの出会いとは…。</itunes:subtitle>
       <itunes:summary>踊り場出張版ｉｎイノマーロックフェスティバルとしてお送りした今回。たくさんのロックスターが来てくれましたが、アフタートークでは楽屋近くにいた上出遼平さんをお迎えしました。元テレビマンで現ニートの上出さんとイノマーさんの出会いとは…。
 Learn more about your ad choices. Visit podcastchoices.com/adchoices</itunes:summary>
@@ -4072,7 +4089,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 11 Jul 2022 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c431e7a2-da9c-11ed-b0bc-0fd16d356e79/image/c294cbbbf94cf287.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c431e7a2-da9c-11ed-b0bc-0fd16d356e79/image/c294cbbbf94cf287.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>もぐらに急に仕事が入ったため、めちゃくちゃ短いです。すみません。でもチューあげます。
 </itunes:subtitle>
       <itunes:summary>もぐらに急に仕事が入ったため、めちゃくちゃ短いです。すみません。でもチューあげます。
@@ -4094,7 +4111,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 04 Jul 2022 20:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c446cec4-da9c-11ed-b0bc-ab27721284c6/image/a4878ecfcff6d120.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c446cec4-da9c-11ed-b0bc-ab27721284c6/image/a4878ecfcff6d120.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>チューください／アメトーーク踊りたくない芸人／ＮＳＣの授業／この後の予定</itunes:subtitle>
       <itunes:summary>チューください／アメトーーク踊りたくない芸人／ＮＳＣの授業／この後の予定
 Learn more about your ad choices. Visit podcastchoices.com/adchoices</itunes:summary>
@@ -4114,7 +4131,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 27 Jun 2022 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c4701a7c-da9c-11ed-b0bc-63e3a1b3d4bc/image/2d951309aebe1a5b.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c4701a7c-da9c-11ed-b0bc-63e3a1b3d4bc/image/2d951309aebe1a5b.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>踊り場公式本用に永井さんのマイカーを撮影しに行きました。踊り場公式本2017-2021は、８月２日発売です！
 </itunes:subtitle>
       <itunes:summary>踊り場公式本用に永井さんのマイカーを撮影しに行きました。踊り場公式本2017-2021は、８月２日発売です！
@@ -4136,7 +4153,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 20 Jun 2022 20:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c484db7e-da9c-11ed-b0bc-2b6280e85591/image/1652eb447ab93465.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c484db7e-da9c-11ed-b0bc-2b6280e85591/image/1652eb447ab93465.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>新コーナー「かたまりさんチューください」／かたまりＦＣ続報</itunes:subtitle>
       <itunes:summary>新コーナー「かたまりさんチューください」／かたまりＦＣ続報
 Learn more about your ad choices. Visit podcastchoices.com/adchoices</itunes:summary>
@@ -4156,7 +4173,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 13 Jun 2022 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c4c21dc2-da9c-11ed-b0bc-57b89996104a/image/8146ec3c26a20eed.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c4c21dc2-da9c-11ed-b0bc-57b89996104a/image/8146ec3c26a20eed.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>日テレジャックしてきました／見取り図リリーさんと／コロナ禍の高校生活／「侵入者のコーナー」
 </itunes:subtitle>
       <itunes:summary>日テレジャックしてきました／見取り図リリーさんと／コロナ禍の高校生活／「侵入者のコーナー」
@@ -4178,7 +4195,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 06 Jun 2022 21:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c4d77596-da9c-11ed-b0bc-475ddea17529/image/e8318f9ffb1576c3.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c4d77596-da9c-11ed-b0bc-475ddea17529/image/e8318f9ffb1576c3.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>和田屋／侵入者のコーナー／かたまりＦＣテーマソング</itunes:subtitle>
       <itunes:summary>和田屋／侵入者のコーナー／かたまりＦＣテーマソング
 Learn more about your ad choices. Visit podcastchoices.com/adchoices</itunes:summary>
@@ -4198,7 +4215,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Tue, 31 May 2022 21:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c51633b2-da9c-11ed-b0bc-d7dd09677b82/image/ad1c27c088e2cfb4.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c51633b2-da9c-11ed-b0bc-d7dd09677b82/image/ad1c27c088e2cfb4.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>ラヴィット／タルトタタン／彼女／もぐら初主演ドラマ「歯無しのグルメ」</itunes:subtitle>
       <itunes:summary>ラヴィット／タルトタタン／彼女／もぐら初主演ドラマ「歯無しのグルメ」
 Learn more about your ad choices. Visit podcastchoices.com/adchoices</itunes:summary>
@@ -4218,7 +4235,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 23 May 2022 19:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c54134ae-da9c-11ed-b0bc-33869419abf2/image/dcbb21e1394ececa.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c54134ae-da9c-11ed-b0bc-33869419abf2/image/dcbb21e1394ececa.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>裁判終了後のアフタートーク。実は同棲のヒントは出ていた！！</itunes:subtitle>
       <itunes:summary>裁判終了後のアフタートーク。実は同棲のヒントは出ていた！！
 Learn more about your ad choices. Visit podcastchoices.com/adchoices</itunes:summary>
@@ -4238,7 +4255,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 16 May 2022 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c56a0ba4-da9c-11ed-b0bc-2395b155b4dc/image/f0e3102cb8cc560e.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c56a0ba4-da9c-11ed-b0bc-2395b155b4dc/image/f0e3102cb8cc560e.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>誕プレ／結婚式の余興／悩める少年からの相談メール
 </itunes:subtitle>
       <itunes:summary>誕プレ／結婚式の余興／悩める少年からの相談メール
@@ -4260,7 +4277,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 09 May 2022 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c593dcae-da9c-11ed-b0bc-3b83b4423e24/image/cbc30ffc31872530.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c593dcae-da9c-11ed-b0bc-3b83b4423e24/image/cbc30ffc31872530.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>リスナーは見た／サカつく！メンバー書類審査②／質問案
 </itunes:subtitle>
       <itunes:summary>リスナーは見た／サカつく！メンバー書類審査②／質問案
@@ -4282,7 +4299,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 02 May 2022 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c5a85d64-da9c-11ed-b0bc-43fdd6ea8c39/image/e7785bcb698a8fe1.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c5a85d64-da9c-11ed-b0bc-43fdd6ea8c39/image/e7785bcb698a8fe1.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>リスナーは見た／サカつく！メンバー書類審査／返信
 </itunes:subtitle>
       <itunes:summary>リスナーは見た／サカつく！メンバー書類審査／返信
@@ -4304,7 +4321,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 25 Apr 2022 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c5d7ef2a-da9c-11ed-b0bc-a32ecd677d14/image/cda8946fb9952740.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c5d7ef2a-da9c-11ed-b0bc-a32ecd677d14/image/cda8946fb9952740.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>プラネット賞／もぐら目撃情報／サカつく／あの人が気になります。
 </itunes:subtitle>
       <itunes:summary>プラネット賞／もぐら目撃情報／サカつく／あの人が気になります。
@@ -4326,7 +4343,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 18 Apr 2022 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c6221a14-da9c-11ed-b0bc-0b71247e7a97/image/ebf2f0ccd38f453c.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c6221a14-da9c-11ed-b0bc-0b71247e7a97/image/ebf2f0ccd38f453c.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>ピンチヒッターのレインボー、踊り場を担当してみて…。／未公開のクイズ挑戦者「浦和のマッキー」さん。
 </itunes:subtitle>
       <itunes:summary>ピンチヒッターのレインボー、踊り場を担当してみて…。／未公開のクイズ挑戦者「浦和のマッキー」さん。
@@ -4348,7 +4365,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 11 Apr 2022 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c65329d8-da9c-11ed-b0bc-c33bc2dfbcb2/image/09dc1c4eb4c5e41c.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c65329d8-da9c-11ed-b0bc-c33bc2dfbcb2/image/09dc1c4eb4c5e41c.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>ピンチヒッター・岡野陽一＆鬼越トマホークの反省会です。
 </itunes:subtitle>
       <itunes:summary>ピンチヒッター・岡野陽一＆鬼越トマホークの反省会です。
@@ -4370,7 +4387,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 04 Apr 2022 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c669e8bc-da9c-11ed-b0bc-bbc308558933/image/94aa5e5d0a2616ff.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c669e8bc-da9c-11ed-b0bc-bbc308558933/image/94aa5e5d0a2616ff.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>大阪のレンタルスタジオで収録のため、アフタートークは短めです（延長料金対策）。単独の感想や、背中情報などなど。空気階段第５回単独公演「ｆａｒｔ」の配信は、４月１０日（日）まで観れます。
 </itunes:subtitle>
       <itunes:summary>大阪のレンタルスタジオで収録のため、アフタートークは短めです（延長料金対策）。単独の感想や、背中情報などなど。空気階段第５回単独公演「ｆａｒｔ」の配信は、４月１０日（日）まで観れます。
@@ -4392,7 +4409,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 28 Mar 2022 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c69b468c-da9c-11ed-b0bc-afe94a548cce/image/ad23c96e8ecb17c9.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c69b468c-da9c-11ed-b0bc-afe94a548cce/image/ad23c96e8ecb17c9.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>怒られそうなのでお蔵入りにしようかと思ったのですが、、、「アフタートークまだか」の声が多かったので一応公開します、、、。
 </itunes:subtitle>
       <itunes:summary>怒られそうなのでお蔵入りにしようかと思ったのですが、、、「アフタートークまだか」の声が多かったので一応公開します、、、。
@@ -4414,7 +4431,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 14 Mar 2022 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c6fb4910-da9c-11ed-b0bc-1b2e5bb24939/image/cc32a9a066c3c0d0.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c6fb4910-da9c-11ed-b0bc-1b2e5bb24939/image/cc32a9a066c3c0d0.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>久々の通常放送／単独ライブ年齢制限問題／最後のシナデクロ
 </itunes:subtitle>
       <itunes:summary>久々の通常放送／単独ライブ年齢制限問題／最後のシナデクロ
@@ -4436,7 +4453,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 07 Mar 2022 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c72b9fca-da9c-11ed-b0bc-5718da17a295/image/f73abc6b6e160d5a.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c72b9fca-da9c-11ed-b0bc-5718da17a295/image/f73abc6b6e160d5a.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>かたまりの奇行／岡野さんの飯の選び方／近況トーク
 </itunes:subtitle>
       <itunes:summary>かたまりの奇行／岡野さんの飯の選び方／近況トーク
@@ -4458,7 +4475,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 28 Feb 2022 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c745d8cc-da9c-11ed-b0bc-93d2327355e3/image/513d4eebb0459c06.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c745d8cc-da9c-11ed-b0bc-93d2327355e3/image/513d4eebb0459c06.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>急遽ロケになったのでアフタートーク録れなかったのですが、残念がる声を頂きましたので…。アフタートークではないですが、車内の音声から未公開部分を見つけました。ほんのちょっとですが、これをアフタートークの代わりとさせてください。
 </itunes:subtitle>
       <itunes:summary>急遽ロケになったのでアフタートーク録れなかったのですが、残念がる声を頂きましたので…。アフタートークではないですが、車内の音声から未公開部分を見つけました。ほんのちょっとですが、これをアフタートークの代わりとさせてください。
@@ -4480,7 +4497,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 21 Feb 2022 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c775503e-da9c-11ed-b0bc-8bf6dcb41e7a/image/568e534d734080d1.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c775503e-da9c-11ed-b0bc-8bf6dcb41e7a/image/568e534d734080d1.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>かたまりが出したい「鍋のシメ専門店」で雇う鍋嬢の面接。これにて一旦終了です。
 </itunes:subtitle>
       <itunes:summary>かたまりが出したい「鍋のシメ専門店」で雇う鍋嬢の面接。これにて一旦終了です。
@@ -4502,7 +4519,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 14 Feb 2022 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c7a5843e-da9c-11ed-b0bc-374ed6eabfa7/image/b4f43ec0a2881821.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c7a5843e-da9c-11ed-b0bc-374ed6eabfa7/image/b4f43ec0a2881821.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>ジャンプの新連載／かたまりが観てない番組／インプラント問題
 </itunes:subtitle>
       <itunes:summary>ジャンプの新連載／かたまりが観てない番組／インプラント問題
@@ -4524,7 +4541,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 07 Feb 2022 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c7ec22f4-da9c-11ed-b0bc-cb0dfbe3abc4/image/e85b8e1a59f3d5b4.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c7ec22f4-da9c-11ed-b0bc-cb0dfbe3abc4/image/e85b8e1a59f3d5b4.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>ついに単独ライブ開幕／尿飛び散り問題解決へ
 </itunes:subtitle>
       <itunes:summary>ついに単独ライブ開幕／尿飛び散り問題解決へ
@@ -4546,7 +4563,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 31 Jan 2022 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c80534d8-da9c-11ed-b0bc-0f7340beba15/image/953d2ab244cfd72e.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c80534d8-da9c-11ed-b0bc-0f7340beba15/image/953d2ab244cfd72e.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>トイレ立ち小便問題／「鍋のシメ専門店プロジェクト（鍋プロ）」
 </itunes:subtitle>
       <itunes:summary>トイレ立ち小便問題／「鍋のシメ専門店プロジェクト（鍋プロ）」
@@ -4568,7 +4585,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 24 Jan 2022 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c834e610-da9c-11ed-b0bc-df12738fa34d/image/6cc1bc1336a8a5fe.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c834e610-da9c-11ed-b0bc-df12738fa34d/image/6cc1bc1336a8a5fe.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>家柄／高円寺／水川かたまりプロデュース「鍋のシメ専門店」、鍋嬢書類選考
 </itunes:subtitle>
       <itunes:summary>家柄／高円寺／水川かたまりプロデュース「鍋のシメ専門店」、鍋嬢書類選考
@@ -4590,7 +4607,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 17 Jan 2022 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c87c2d04-da9c-11ed-b0bc-5fa930132ead/image/6ce7d784802b2feb.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c87c2d04-da9c-11ed-b0bc-5fa930132ead/image/6ce7d784802b2feb.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>くら寿司情報／鍋のシメ専門店会議／１１月と１２月のシナデクロ
 </itunes:subtitle>
       <itunes:summary>くら寿司情報／鍋のシメ専門店会議／１１月と１２月のシナデクロ
@@ -4612,7 +4629,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 10 Jan 2022 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c893ca54-da9c-11ed-b0bc-4b203fab2165/image/0eb74933b559cc06.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c893ca54-da9c-11ed-b0bc-4b203fab2165/image/0eb74933b559cc06.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>お年玉を貰う岡野さん／もぐら目撃情報
 </itunes:subtitle>
       <itunes:summary>お年玉を貰う岡野さん／もぐら目撃情報
@@ -4634,7 +4651,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 03 Jan 2022 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c8c2e500-da9c-11ed-b0bc-abf2491ffc41/image/719c0a9612ecc89b.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c8c2e500-da9c-11ed-b0bc-abf2491ffc41/image/719c0a9612ecc89b.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>レインボーの配信チケットを売るためキモ芸人２人がインスタライブでコラボ。デブ芸人２人が実況します。
 </itunes:subtitle>
       <itunes:summary>レインボーの配信チケットを売るためキモ芸人２人がインスタライブでコラボ。デブ芸人２人が実況します。
@@ -4656,7 +4673,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 27 Dec 2021 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c8f1e4cc-da9c-11ed-b0bc-efe167948526/image/9a4c9f6ebb774d08.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c8f1e4cc-da9c-11ed-b0bc-efe167948526/image/9a4c9f6ebb774d08.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>今までは信じられないような番組に、次々と出演させてもらいました。
 </itunes:subtitle>
       <itunes:summary>今までは信じられないような番組に、次々と出演させてもらいました。
@@ -4678,7 +4695,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 20 Dec 2021 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c938bf1e-da9c-11ed-b0bc-87fee65a80b2/image/64d098531d08d844.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c938bf1e-da9c-11ed-b0bc-87fee65a80b2/image/64d098531d08d844.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>先週のアフタートークに寄せられた「友人の舌ピ」についてのメール。
 </itunes:subtitle>
       <itunes:summary>先週のアフタートークに寄せられた「友人の舌ピ」についてのメール。
@@ -4700,7 +4717,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 13 Dec 2021 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c9520852-da9c-11ed-b0bc-abd3ffce44fd/image/548c28c97874dadb.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c9520852-da9c-11ed-b0bc-abd3ffce44fd/image/548c28c97874dadb.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>もぐら目撃情報／かたまり薄毛情報／バナナサンド／舌ピ
 </itunes:subtitle>
       <itunes:summary>もぐら目撃情報／かたまり薄毛情報／バナナサンド／舌ピ
@@ -4722,7 +4739,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 06 Dec 2021 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c99b23f2-da9c-11ed-b0bc-6b41392ecfbd/image/febe64a3fe471bf3.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c99b23f2-da9c-11ed-b0bc-6b41392ecfbd/image/febe64a3fe471bf3.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>単独ライブタイトル案／７ＳＰＯＴの恋／プールサイドで目撃／抱かれたい男芸人
 </itunes:subtitle>
       <itunes:summary>単独ライブタイトル案／７ＳＰＯＴの恋／プールサイドで目撃／抱かれたい男芸人
@@ -4744,7 +4761,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 29 Nov 2021 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c9cbb846-da9c-11ed-b0bc-e35241758ece/image/03158a4f19c4ff6f.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c9cbb846-da9c-11ed-b0bc-e35241758ece/image/03158a4f19c4ff6f.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>もぐら目撃談／ドラフトコント／１０月のシナデクロ
 </itunes:subtitle>
       <itunes:summary>もぐら目撃談／ドラフトコント／１０月のシナデクロ
@@ -4766,7 +4783,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 22 Nov 2021 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c9fb5e3e-da9c-11ed-b0bc-4fbef1ab767c/image/fa1f4daa14760159.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/c9fb5e3e-da9c-11ed-b0bc-4fbef1ab767c/image/fa1f4daa14760159.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>引き続き大踊り場の反省会／それぞれの彼女の話
 </itunes:subtitle>
       <itunes:summary>引き続き大踊り場の反省会／それぞれの彼女の話
@@ -4788,7 +4805,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 15 Nov 2021 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/ca2c4d5a-da9c-11ed-b0bc-dba266d23d64/image/e4b249747aea6938.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/ca2c4d5a-da9c-11ed-b0bc-dba266d23d64/image/e4b249747aea6938.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>「有吉の壁」で武道館立ってきました　（※今週は収録時間の関係でアフタートークが録れませんでした。代わりに本編に入りきらなかった未公開部分を配信します。）
 </itunes:subtitle>
       <itunes:summary>「有吉の壁」で武道館立ってきました　（※今週は収録時間の関係でアフタートークが録れませんでした。代わりに本編に入りきらなかった未公開部分を配信します。）
@@ -4810,7 +4827,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 08 Nov 2021 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/ca5dfb84-da9c-11ed-b0bc-8b1e51142dfa/image/b159591309ad6b8d.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/ca5dfb84-da9c-11ed-b0bc-8b1e51142dfa/image/b159591309ad6b8d.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>壁で武道館／佐藤勝利くん／侵入者のコーナー
 </itunes:subtitle>
       <itunes:summary>壁で武道館／佐藤勝利くん／侵入者のコーナー
@@ -4832,7 +4849,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 01 Nov 2021 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/ca8edb46-da9c-11ed-b0bc-e7ed98bdb692/image/61c3052ccc81662a.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/ca8edb46-da9c-11ed-b0bc-e7ed98bdb692/image/61c3052ccc81662a.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Sexy Zone佐藤勝利くん／突如復活「侵入者のコーナー」
 </itunes:subtitle>
       <itunes:summary>Sexy Zone佐藤勝利くん／突如復活「侵入者のコーナー」
@@ -4854,7 +4871,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 25 Oct 2021 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/caa6f9a6-da9c-11ed-b0bc-1fbbae197ba9/image/1f4c9aa47c1e63ee.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/caa6f9a6-da9c-11ed-b0bc-1fbbae197ba9/image/1f4c9aa47c1e63ee.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>子供の頃に流行った“引っかけ”を募集しました。
 </itunes:subtitle>
       <itunes:summary>子供の頃に流行った“引っかけ”を募集しました。
@@ -4876,7 +4893,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 18 Oct 2021 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cad4f040-da9c-11ed-b0bc-673c01f148d6/image/547cccc37fced128.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cad4f040-da9c-11ed-b0bc-673c01f148d6/image/547cccc37fced128.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>帰れま１０／１９３５６４／９月のシナデクロ
 </itunes:subtitle>
       <itunes:summary>帰れま１０／１９３５６４／９月のシナデクロ
@@ -4898,7 +4915,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 11 Oct 2021 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cb07b0a2-da9c-11ed-b0bc-2378eed1c631/image/f25804672a117a3e.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cb07b0a2-da9c-11ed-b0bc-2378eed1c631/image/f25804672a117a3e.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>クズ芸人界の未来／ビジュ爆発問題／ロミオとジュリエット近況
 </itunes:subtitle>
       <itunes:summary>クズ芸人界の未来／ビジュ爆発問題／ロミオとジュリエット近況
@@ -4920,7 +4937,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 04 Oct 2021 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cb51b4ae-da9c-11ed-b0bc-7b7ecd300cf9/image/2d1ea4784ae488f0.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cb51b4ae-da9c-11ed-b0bc-7b7ecd300cf9/image/2d1ea4784ae488f0.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>生放送で読み切れなかった祝福メールがたくさん。いろんな方にお世話になりました。
 </itunes:subtitle>
       <itunes:summary>生放送で読み切れなかった祝福メールがたくさん。いろんな方にお世話になりました。
@@ -4942,7 +4959,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 27 Sep 2021 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cb7d9632-da9c-11ed-b0bc-0b2c37fed6c2/image/3df5a296325e3f90.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cb7d9632-da9c-11ed-b0bc-0b2c37fed6c2/image/3df5a296325e3f90.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>パチゆき／「１９３５６４（一休さん殺し）」の謎
 </itunes:subtitle>
       <itunes:summary>パチゆき／「１９３５６４（一休さん殺し）」の謎
@@ -4964,7 +4981,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 20 Sep 2021 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cb928114-da9c-11ed-b0bc-6737ac775a74/image/f41599cc098e4156.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cb928114-da9c-11ed-b0bc-6737ac775a74/image/f41599cc098e4156.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>パチゆき／子供の頃怖かったもの／印象に残ってるトリビア
 </itunes:subtitle>
       <itunes:summary>パチゆき／子供の頃怖かったもの／印象に残ってるトリビア
@@ -4986,7 +5003,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 13 Sep 2021 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cbd5fc6e-da9c-11ed-b0bc-1b7fa13ce887/image/c8363a9dd3dd9b7d.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cbd5fc6e-da9c-11ed-b0bc-1b7fa13ce887/image/c8363a9dd3dd9b7d.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>パチゆき／８月のシナデクロまとめ
 </itunes:subtitle>
       <itunes:summary>パチゆき／８月のシナデクロまとめ
@@ -5008,7 +5025,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 06 Sep 2021 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cbffc71a-da9c-11ed-b0bc-b779adaf041d/image/19c0031330d82136.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cbffc71a-da9c-11ed-b0bc-b779adaf041d/image/19c0031330d82136.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>パチンコ初体験者からクレーム／「子供の頃怖かったもの」
 </itunes:subtitle>
       <itunes:summary>パチンコ初体験者からクレーム／「子供の頃怖かったもの」
@@ -5030,7 +5047,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 30 Aug 2021 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cc43ce2e-da9c-11ed-b0bc-b3b944985fa6/image/998fd5be29d387eb.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cc43ce2e-da9c-11ed-b0bc-b3b944985fa6/image/998fd5be29d387eb.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>本編では読み切れなかった「子供の頃怖かったもの」のメール紹介しています。
 </itunes:subtitle>
       <itunes:summary>本編では読み切れなかった「子供の頃怖かったもの」のメール紹介しています。
@@ -5052,7 +5069,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 23 Aug 2021 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cc7bb7bc-da9c-11ed-b0bc-63bc7824c4c4/image/42c3c1ddb6c34995.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cc7bb7bc-da9c-11ed-b0bc-63bc7824c4c4/image/42c3c1ddb6c34995.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>じゃない人に逢いたい／かたまりパチンコ体験
 </itunes:subtitle>
       <itunes:summary>じゃない人に逢いたい／かたまりパチンコ体験
@@ -5074,7 +5091,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 16 Aug 2021 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cca65a9e-da9c-11ed-b0bc-cfcddb9a78b6/image/be9588ce4c64e95f.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cca65a9e-da9c-11ed-b0bc-cfcddb9a78b6/image/be9588ce4c64e95f.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>生放送後のアフタートーク／パチンカーに喫煙者が多いのはなぜ？　ゲスト：岡野陽一
 </itunes:subtitle>
       <itunes:summary>生放送後のアフタートーク／パチンカーに喫煙者が多いのはなぜ？　ゲスト：岡野陽一
@@ -5096,7 +5113,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 09 Aug 2021 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/ccd15726-da9c-11ed-b0bc-7f6cf68382cd/image/24a97cd71fca2a75.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/ccd15726-da9c-11ed-b0bc-7f6cf68382cd/image/24a97cd71fca2a75.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>ドラマ「お耳に合いましたら」／再びシナデクロ
 </itunes:subtitle>
       <itunes:summary>ドラマ「お耳に合いましたら」／再びシナデクロ
@@ -5118,7 +5135,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 02 Aug 2021 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cce6239a-da9c-11ed-b0bc-7b8da47376b1/image/7d0cd08b1462e294.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cce6239a-da9c-11ed-b0bc-7b8da47376b1/image/7d0cd08b1462e294.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>放送ではカットしましたが、かたまりが３０分くらいゴネ続けたためスタジオの時間がなくなりました。すごい短めのアフタートークどうぞ。
 </itunes:subtitle>
       <itunes:summary>放送ではカットしましたが、かたまりが３０分くらいゴネ続けたためスタジオの時間がなくなりました。すごい短めのアフタートークどうぞ。
@@ -5140,7 +5157,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 26 Jul 2021 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cd0fd32a-da9c-11ed-b0bc-f7e977efa14b/image/631dd1a23e0501d2.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cd0fd32a-da9c-11ed-b0bc-f7e977efa14b/image/631dd1a23e0501d2.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>ドラマ「お耳に合いましたら」／マキオカリー
 </itunes:subtitle>
       <itunes:summary>ドラマ「お耳に合いましたら」／マキオカリー
@@ -5162,7 +5179,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 19 Jul 2021 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cd511e20-da9c-11ed-b0bc-9b1752e4a224/image/ba69ec9cb1623fd5.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cd511e20-da9c-11ed-b0bc-9b1752e4a224/image/ba69ec9cb1623fd5.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>ピンネタを考える／四千頭身・「有吉の壁」の喫煙所／酔ってるメール
 </itunes:subtitle>
       <itunes:summary>ピンネタを考える／四千頭身・「有吉の壁」の喫煙所／酔ってるメール
@@ -5184,7 +5201,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 12 Jul 2021 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cd66cc70-da9c-11ed-b0bc-634c2db02d10/image/9f1a88c25e74e42d.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cd66cc70-da9c-11ed-b0bc-634c2db02d10/image/9f1a88c25e74e42d.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>初の大阪収録を終えて‥。まだまだ思い出す平和寮の思い出たち／コスプレ
 </itunes:subtitle>
       <itunes:summary>初の大阪収録を終えて‥。まだまだ思い出す平和寮の思い出たち／コスプレ
@@ -5206,7 +5223,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 05 Jul 2021 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cda71eb0-da9c-11ed-b0bc-cb3d1d3196eb/image/e28414c51bb624f6.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cda71eb0-da9c-11ed-b0bc-cb3d1d3196eb/image/e28414c51bb624f6.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>「Ｑさま」で長嶋一茂さんと共演しました／「私って痴女ですか？僕ってスケベですか？」
 </itunes:subtitle>
       <itunes:summary>「Ｑさま」で長嶋一茂さんと共演しました／「私って痴女ですか？僕ってスケベですか？」
@@ -5228,7 +5245,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 28 Jun 2021 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cdbed050-da9c-11ed-b0bc-9b72a1c2d807/image/2c8fe25f0a3a7c8f.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cdbed050-da9c-11ed-b0bc-9b72a1c2d807/image/2c8fe25f0a3a7c8f.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>次の仕事に出なくてはいけなくなり、アフタートークが録れませんでした。無茶な方法で録ろうとしましたが…。
 </itunes:subtitle>
       <itunes:summary>次の仕事に出なくてはいけなくなり、アフタートークが録れませんでした。無茶な方法で録ろうとしましたが…。
@@ -5250,7 +5267,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 21 Jun 2021 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cde7fcd2-da9c-11ed-b0bc-1f74250388a8/image/16a278ddc94b3621.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cde7fcd2-da9c-11ed-b0bc-1f74250388a8/image/16a278ddc94b3621.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>肩が上がらない／ロンハー問題で吉田さんは怒っている／Ｆ組／延長
 </itunes:subtitle>
       <itunes:summary>肩が上がらない／ロンハー問題で吉田さんは怒っている／Ｆ組／延長
@@ -5272,7 +5289,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 14 Jun 2021 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/ce127778-da9c-11ed-b0bc-dbbcef6ea86e/image/0a59389739c4f1a7.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/ce127778-da9c-11ed-b0bc-dbbcef6ea86e/image/0a59389739c4f1a7.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>子供の頃の写真／女性の下着の色は〇〇と同じ説
 </itunes:subtitle>
       <itunes:summary>子供の頃の写真／女性の下着の色は〇〇と同じ説
@@ -5294,7 +5311,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 07 Jun 2021 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/ce56f1dc-da9c-11ed-b0bc-a3768c916e73/image/e4b9e2492069686d.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/ce56f1dc-da9c-11ed-b0bc-a3768c916e73/image/e4b9e2492069686d.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>深夜収録で体力の限界＆もぐらの喉限界ということで・・・、すみませんが今回は通常のアフタートークは無しです。ここ最近、時間の関係で入りきらなかった未公開集をまとめました。／「もぐら陰謀論を聞かされる（#210）」「なんか怒られました（#215）」「うんこしたくなる瞬間（#213）」
 </itunes:subtitle>
       <itunes:summary>深夜収録で体力の限界＆もぐらの喉限界ということで・・・、すみませんが今回は通常のアフタートークは無しです。ここ最近、時間の関係で入りきらなかった未公開集をまとめました。／「もぐら陰謀論を聞かされる（#210）」「なんか怒られました（#215）」「うんこしたくなる瞬間（#213）」
@@ -5316,7 +5333,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 31 May 2021 19:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/ce8a6224-da9c-11ed-b0bc-fb5691f2e0d9/image/24285026384deb1f.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/ce8a6224-da9c-11ed-b0bc-fb5691f2e0d9/image/24285026384deb1f.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>リスナーのモノマネ紹介／佐藤栞里さん／サイコゥ報告／トンボが見たい女子大生
 </itunes:subtitle>
       <itunes:summary>リスナーのモノマネ紹介／佐藤栞里さん／サイコゥ報告／トンボが見たい女子大生
@@ -5338,7 +5355,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 24 May 2021 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/ce9e40fa-da9c-11ed-b0bc-972540e0c559/image/20e6f7cfaed0f7d1.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/ce9e40fa-da9c-11ed-b0bc-972540e0c559/image/20e6f7cfaed0f7d1.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>ＤＶＤ感想メール／カイロプラクティックその後／「私って痴女ですか？僕ってスケベですか？」～スケベの発明
 </itunes:subtitle>
       <itunes:summary>ＤＶＤ感想メール／カイロプラクティックその後／「私って痴女ですか？僕ってスケベですか？」～スケベの発明
@@ -5360,7 +5377,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 17 May 2021 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cedcf930-da9c-11ed-b0bc-77fabc6d40eb/image/5b3b19a06897fc4d.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cedcf930-da9c-11ed-b0bc-77fabc6d40eb/image/5b3b19a06897fc4d.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>もぐら３４歳／イニエスタ／ボルト情報／赤ちゃん爆笑／「私って痴女ですか？僕ってスケベですか？」／個室ビデオの店長さんへ
 </itunes:subtitle>
       <itunes:summary>もぐら３４歳／イニエスタ／ボルト情報／赤ちゃん爆笑／「私って痴女ですか？僕ってスケベですか？」／個室ビデオの店長さんへ
@@ -5382,7 +5399,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 10 May 2021 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cf05eba6-da9c-11ed-b0bc-6f9d01fa3a7a/image/8685774a02f3bfca.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cf05eba6-da9c-11ed-b0bc-6f9d01fa3a7a/image/8685774a02f3bfca.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>作家せおとステーキ／月９出演／「私って痴女ですか？僕ってスケベですか？」
 </itunes:subtitle>
       <itunes:summary>作家せおとステーキ／月９出演／「私って痴女ですか？僕ってスケベですか？」
@@ -5404,7 +5421,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 03 May 2021 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cf1a85a2-da9c-11ed-b0bc-53b5abd57aba/image/5d27b29619836964.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cf1a85a2-da9c-11ed-b0bc-53b5abd57aba/image/5d27b29619836964.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>水川かたまり極秘交際裁判が開かれた結果、最高裁まで来てしまいました。果たして、判決は・・・？？／ゲスト：岡野陽一
 </itunes:subtitle>
       <itunes:summary>水川かたまり極秘交際裁判が開かれた結果、最高裁まで来てしまいました。果たして、判決は・・・？？／ゲスト：岡野陽一
@@ -5426,7 +5443,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 26 Apr 2021 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cf5ad7ec-da9c-11ed-b0bc-27007697e086/image/192de19f920db757.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cf5ad7ec-da9c-11ed-b0bc-27007697e086/image/192de19f920db757.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>幸せ回／恋愛相談／コーナー「私って痴女ですか？僕ってスケベですか？」～謝罪文
 </itunes:subtitle>
       <itunes:summary>幸せ回／恋愛相談／コーナー「私って痴女ですか？僕ってスケベですか？」～謝罪文
@@ -5448,7 +5465,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 19 Apr 2021 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cf8565a2-da9c-11ed-b0bc-cfdaab553b84/image/4bba2c18753b263b.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cf8565a2-da9c-11ed-b0bc-cfdaab553b84/image/4bba2c18753b263b.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>T-1グランプリ／海外／「私って痴女ですか？僕ってスケベですか？」
 </itunes:subtitle>
       <itunes:summary>T-1グランプリ／海外／「私って痴女ですか？僕ってスケベですか？」
@@ -5470,7 +5487,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 12 Apr 2021 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cfae7596-da9c-11ed-b0bc-af303554fa0a/image/c373b56b62e5580c.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cfae7596-da9c-11ed-b0bc-af303554fa0a/image/c373b56b62e5580c.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>ズッ友／ボートレースにハマってしまいそうで心配／コーナー「私って痴女ですか？僕ってスケベですか？」～ドンキのＪＫ
 </itunes:subtitle>
       <itunes:summary>ズッ友／ボートレースにハマってしまいそうで心配／コーナー「私って痴女ですか？僕ってスケベですか？」～ドンキのＪＫ
@@ -5492,7 +5509,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Tue, 06 Apr 2021 03:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cfc29d78-da9c-11ed-b0bc-13e8393736f8/image/22333047fbe6dde8.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cfc29d78-da9c-11ed-b0bc-13e8393736f8/image/22333047fbe6dde8.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>コント番組「笑う心臓」／高円寺／団地／コーナー「私って痴女ですか？僕ってスケベですか？」／クラウド限定の新コーナー
 </itunes:subtitle>
       <itunes:summary>コント番組「笑う心臓」／高円寺／団地／コーナー「私って痴女ですか？僕ってスケベですか？」／クラウド限定の新コーナー
@@ -5514,7 +5531,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 29 Mar 2021 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cfed0a36-da9c-11ed-b0bc-bb767b952510/image/39e3d8b8e18eee77.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/cfed0a36-da9c-11ed-b0bc-bb767b952510/image/39e3d8b8e18eee77.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>ファミマのラジオ感想／コーナー「なんか怒られました」「私って痴女ですか？僕ってスケベですか？」
 </itunes:subtitle>
       <itunes:summary>ファミマのラジオ感想／コーナー「なんか怒られました」「私って痴女ですか？僕ってスケベですか？」
@@ -5536,7 +5553,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 27 Mar 2021 19:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d02b9aee-da9c-11ed-b0bc-c3f0d81972d6/image/7ebe0911cfd03d48.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d02b9aee-da9c-11ed-b0bc-c3f0d81972d6/image/7ebe0911cfd03d48.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>もぐらトイレ問題／岡野とタワマン②
 </itunes:subtitle>
       <itunes:summary>もぐらトイレ問題／岡野とタワマン②
@@ -5558,7 +5575,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 20 Mar 2021 19:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d040ad94-da9c-11ed-b0bc-836c6d119c0a/image/a250cd3ec35c5925.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d040ad94-da9c-11ed-b0bc-836c6d119c0a/image/a250cd3ec35c5925.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>う大さんに緊張／農家／裏問題／せお／「私って痴女ですか？僕ってスケベですか？」
 </itunes:subtitle>
       <itunes:summary>う大さんに緊張／農家／裏問題／せお／「私って痴女ですか？僕ってスケベですか？」
@@ -5580,7 +5597,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 13 Mar 2021 19:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d07e1922-da9c-11ed-b0bc-9bbe6d04f0a1/image/1d78ff23e2cad7ab.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d07e1922-da9c-11ed-b0bc-9bbe6d04f0a1/image/1d78ff23e2cad7ab.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>５年目突入、放送時間拡大出来たのもリスナーの皆さんのおかげです。／オズワルド／コーナー「私って痴女ですか？僕ってスケベですか？」
 </itunes:subtitle>
       <itunes:summary>５年目突入、放送時間拡大出来たのもリスナーの皆さんのおかげです。／オズワルド／コーナー「私って痴女ですか？僕ってスケベですか？」
@@ -5602,7 +5619,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 06 Mar 2021 19:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d0a73cc6-da9c-11ed-b0bc-fb0b2b0ccf74/image/ea88f6b4c2e14f70.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d0a73cc6-da9c-11ed-b0bc-fb0b2b0ccf74/image/ea88f6b4c2e14f70.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>岡山のパチンコ屋／ジャニーズWESTとの邂逅／「私って痴女ですか？僕ってスケベですか？」クラウド延長戦
 </itunes:subtitle>
       <itunes:summary>岡山のパチンコ屋／ジャニーズWESTとの邂逅／「私って痴女ですか？僕ってスケベですか？」クラウド延長戦
@@ -5624,7 +5641,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 27 Feb 2021 19:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d0d264b4-da9c-11ed-b0bc-0b687c8986dc/image/e896b9597f6705ff.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d0d264b4-da9c-11ed-b0bc-0b687c8986dc/image/e896b9597f6705ff.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>子供に親の職業をどうやって説明する？／進学先で空気階段好きを見つけるには／オフィシャルサイト
 </itunes:subtitle>
       <itunes:summary>子供に親の職業をどうやって説明する？／進学先で空気階段好きを見つけるには／オフィシャルサイト
@@ -5646,7 +5663,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sun, 21 Feb 2021 07:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d0e72b42-da9c-11ed-b0bc-ef7e705fb238/image/91b8dcf865668013.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d0e72b42-da9c-11ed-b0bc-ef7e705fb238/image/91b8dcf865668013.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>本編に続いて、延長戦。あの女性リスナー登場。史上最悪のダウト。
 </itunes:subtitle>
       <itunes:summary>本編に続いて、延長戦。あの女性リスナー登場。史上最悪のダウト。
@@ -5668,7 +5685,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sun, 14 Feb 2021 14:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d11063fe-da9c-11ed-b0bc-af6646aa1902/image/b3fff8cd7976e285.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d11063fe-da9c-11ed-b0bc-af6646aa1902/image/b3fff8cd7976e285.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>引き続き、作家のせおとお話。せおが帰りたくなった話。
 </itunes:subtitle>
       <itunes:summary>引き続き、作家のせおとお話。せおが帰りたくなった話。
@@ -5690,7 +5707,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sun, 07 Feb 2021 13:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d138d668-da9c-11ed-b0bc-67c8b93add90/image/099bb00627e3477b.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d138d668-da9c-11ed-b0bc-67c8b93add90/image/099bb00627e3477b.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>美容室／母です／名前つけてください
 </itunes:subtitle>
       <itunes:summary>美容室／母です／名前つけてください
@@ -5712,7 +5729,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sun, 31 Jan 2021 12:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d1622932-da9c-11ed-b0bc-eb1eed5e66a7/image/c9b8f896a46bf458.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d1622932-da9c-11ed-b0bc-eb1eed5e66a7/image/c9b8f896a46bf458.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>あの銭湯／かたまりと結婚したいリスナー／もぐら卒アル写真
 </itunes:subtitle>
       <itunes:summary>あの銭湯／かたまりと結婚したいリスナー／もぐら卒アル写真
@@ -5734,7 +5751,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 23 Jan 2021 19:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d1a27168-da9c-11ed-b0bc-d3454c1e05be/image/ea861e8a51e86ec5.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d1a27168-da9c-11ed-b0bc-d3454c1e05be/image/ea861e8a51e86ec5.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>ＤＭどうする？／やべっちＣＵＰについて／つぶグミ
 </itunes:subtitle>
       <itunes:summary>ＤＭどうする？／やべっちＣＵＰについて／つぶグミ
@@ -5756,7 +5773,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 16 Jan 2021 19:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d1b93fba-da9c-11ed-b0bc-435a4bfa10b5/image/eceefd255fa79843.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d1b93fba-da9c-11ed-b0bc-435a4bfa10b5/image/eceefd255fa79843.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>将棋道場／やべっちＣＵＰの感想／イングランドガチ勢
 </itunes:subtitle>
       <itunes:summary>将棋道場／やべっちＣＵＰの感想／イングランドガチ勢
@@ -5778,7 +5795,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 09 Jan 2021 19:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d1fa7854-da9c-11ed-b0bc-2f6190a55f0b/image/2ff2bcbd1f723617.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d1fa7854-da9c-11ed-b0bc-2f6190a55f0b/image/2ff2bcbd1f723617.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>やべっちCUP出場／かたまり新居／さよなら沖ドキ
 </itunes:subtitle>
       <itunes:summary>やべっちCUP出場／かたまり新居／さよなら沖ドキ
@@ -5800,7 +5817,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sun, 03 Jan 2021 03:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d2114534-da9c-11ed-b0bc-57bb049189ae/image/e60500c7a91d12ea.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d2114534-da9c-11ed-b0bc-57bb049189ae/image/e60500c7a91d12ea.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>池田の本名／桃鉄／みどりくん／2021年の抱負
 </itunes:subtitle>
       <itunes:summary>池田の本名／桃鉄／みどりくん／2021年の抱負
@@ -5822,7 +5839,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 26 Dec 2020 19:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d25445e6-da9c-11ed-b0bc-e3be068f5b90/image/e9ed474e98bca463.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d25445e6-da9c-11ed-b0bc-e3be068f5b90/image/e9ed474e98bca463.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>KOUGU維新ミュージカルに、踊り場から生まれたキャラクター「インパクト」が出演！！
 </itunes:subtitle>
       <itunes:summary>KOUGU維新ミュージカルに、踊り場から生まれたキャラクター「インパクト」が出演！！
@@ -5844,7 +5861,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 19 Dec 2020 22:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d2691232-da9c-11ed-b0bc-0f9d151a94ca/image/143ac7011b310ca1.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d2691232-da9c-11ed-b0bc-0f9d151a94ca/image/143ac7011b310ca1.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>離婚後の生活／蟹バンド／仕事の影響
 </itunes:subtitle>
       <itunes:summary>離婚後の生活／蟹バンド／仕事の影響
@@ -5866,7 +5883,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 12 Dec 2020 19:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d29344e4-da9c-11ed-b0bc-839593f710dc/image/61774117282a68fb.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d29344e4-da9c-11ed-b0bc-839593f710dc/image/61774117282a68fb.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>公園デビュー／ドラマの脚本／キスマイの北山くんとセクゾンの勝利くん／もぐら母凸
 </itunes:subtitle>
       <itunes:summary>公園デビュー／ドラマの脚本／キスマイの北山くんとセクゾンの勝利くん／もぐら母凸
@@ -5888,7 +5905,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 05 Dec 2020 19:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d2d54484-da9c-11ed-b0bc-7fe1fa1f6fbc/image/ef8d1a18baee0bfc.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d2d54484-da9c-11ed-b0bc-7fe1fa1f6fbc/image/ef8d1a18baee0bfc.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>ジャパンカップ振り返り／歯／Ｍ－１が楽しみすぎる／神通力
 </itunes:subtitle>
       <itunes:summary>ジャパンカップ振り返り／歯／Ｍ－１が楽しみすぎる／神通力
@@ -5910,7 +5927,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 28 Nov 2020 19:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d2eb2664-da9c-11ed-b0bc-4f9822d923e3/image/991c33524506e0d2.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d2eb2664-da9c-11ed-b0bc-4f9822d923e3/image/991c33524506e0d2.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>大工の源さん／コントの日／あのカップルからメール
 </itunes:subtitle>
       <itunes:summary>大工の源さん／コントの日／あのカップルからメール
@@ -5932,7 +5949,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 21 Nov 2020 19:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d32c80a0-da9c-11ed-b0bc-bb16133b118a/image/77f445f4ee8f7693.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d32c80a0-da9c-11ed-b0bc-bb16133b118a/image/77f445f4ee8f7693.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>幕張のLIVE終わりに感じた青春。THE BLUE HEARTS「夜の盗賊団」が聴きたくなる話です。
 </itunes:subtitle>
       <itunes:summary>幕張のLIVE終わりに感じた青春。THE BLUE HEARTS「夜の盗賊団」が聴きたくなる話です。
@@ -5954,7 +5971,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 14 Nov 2020 19:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d3571edc-da9c-11ed-b0bc-8b5bc5842532/image/5cf73284713def48.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d3571edc-da9c-11ed-b0bc-8b5bc5842532/image/5cf73284713def48.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>もぐらが最近聞きつけたという岡野さんに関する“ある噂”。本人に聞いてみました。
 </itunes:subtitle>
       <itunes:summary>もぐらが最近聞きつけたという岡野さんに関する“ある噂”。本人に聞いてみました。
@@ -5976,7 +5993,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 07 Nov 2020 19:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d370f172-da9c-11ed-b0bc-1ffcb9518da1/image/04500e975bb5cbde.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d370f172-da9c-11ed-b0bc-1ffcb9518da1/image/04500e975bb5cbde.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>プラネット賞／ＪＫハロウィン／踊り場コミュニティで出会ったカップル
 </itunes:subtitle>
       <itunes:summary>プラネット賞／ＪＫハロウィン／踊り場コミュニティで出会ったカップル
@@ -5998,7 +6015,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 31 Oct 2020 19:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d39a68ea-da9c-11ed-b0bc-1b9e420d78a7/image/2f3603015bd5b6be.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d39a68ea-da9c-11ed-b0bc-1b9e420d78a7/image/2f3603015bd5b6be.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>峯田さんへ粗相をした青田に電話をして注意しました。青田（かたまり嫁）の声、初出しです。
 </itunes:subtitle>
       <itunes:summary>峯田さんへ粗相をした青田に電話をして注意しました。青田（かたまり嫁）の声、初出しです。
@@ -6020,7 +6037,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 24 Oct 2020 19:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d3d8bee2-da9c-11ed-b0bc-8f24db1f6f72/image/a8eafc9e7e557cb7.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d3d8bee2-da9c-11ed-b0bc-8f24db1f6f72/image/a8eafc9e7e557cb7.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>峯田さんとごはんに行く際のルール／峯田さん未公開トーク「あわせまＳＨＯＷ」
 </itunes:subtitle>
       <itunes:summary>峯田さんとごはんに行く際のルール／峯田さん未公開トーク「あわせまＳＨＯＷ」
@@ -6042,7 +6059,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Thu, 22 Oct 2020 08:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d4046eb6-da9c-11ed-b0bc-d7274116c699/image/ead187200e89bb2c.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d4046eb6-da9c-11ed-b0bc-d7274116c699/image/ead187200e89bb2c.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>ダイエットのご褒美／シーパップ／MCmonkからのディス
 </itunes:subtitle>
       <itunes:summary>ダイエットのご褒美／シーパップ／MCmonkからのディス
@@ -6064,7 +6081,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 10 Oct 2020 19:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d42f6224-da9c-11ed-b0bc-afb6d91f2d3a/image/bad4e933ea32adce.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d42f6224-da9c-11ed-b0bc-afb6d91f2d3a/image/bad4e933ea32adce.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>リスナーさんから差し入れ／大阪の「月刊コント」出演／ヒガシ逢ウサカ解散
 </itunes:subtitle>
       <itunes:summary>リスナーさんから差し入れ／大阪の「月刊コント」出演／ヒガシ逢ウサカ解散
@@ -6086,7 +6103,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 03 Oct 2020 19:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d4446426-da9c-11ed-b0bc-67afe098856d/image/e396069533ced6cb.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d4446426-da9c-11ed-b0bc-67afe098856d/image/e396069533ced6cb.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>歯があることになんのメリットがあるのか？教えてほしいもぐら／風俗で悩むリスナーからのメール
 </itunes:subtitle>
       <itunes:summary>歯があることになんのメリットがあるのか？教えてほしいもぐら／風俗で悩むリスナーからのメール
@@ -6108,7 +6125,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 28 Sep 2020 10:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d482fdbc-da9c-11ed-b0bc-1f646585912b/image/4e85e50360c9f22b.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d482fdbc-da9c-11ed-b0bc-1f646585912b/image/4e85e50360c9f22b.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>かたまりの女装が大好評／深夜４時すぎ、もぐらが面倒くさいモードに突入
 </itunes:subtitle>
       <itunes:summary>かたまりの女装が大好評／深夜４時すぎ、もぐらが面倒くさいモードに突入
@@ -6130,7 +6147,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Tue, 22 Sep 2020 04:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d498525c-da9c-11ed-b0bc-bf43bc36f201/image/d443df2767a37b31.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d498525c-da9c-11ed-b0bc-bf43bc36f201/image/d443df2767a37b31.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>「有吉の壁」でおなじみ、きつね扮するキャラクターKOUGU維新に水川かたまりが加入。反響がすごいみたいです。
 </itunes:subtitle>
       <itunes:summary>「有吉の壁」でおなじみ、きつね扮するキャラクターKOUGU維新に水川かたまりが加入。反響がすごいみたいです。
@@ -6152,7 +6169,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 12 Sep 2020 19:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d4d8cca6-da9c-11ed-b0bc-af933d54fb5c/image/f02ce20d62d25397.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d4d8cca6-da9c-11ed-b0bc-af933d54fb5c/image/f02ce20d62d25397.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>本編に入りきらなかったのでアフタートークで配信。さらば青春の光とキングオブコントの話
 </itunes:subtitle>
       <itunes:summary>本編に入りきらなかったのでアフタートークで配信。さらば青春の光とキングオブコントの話
@@ -6174,7 +6191,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 05 Sep 2020 19:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d503b15a-da9c-11ed-b0bc-93fd87ba2eb1/image/b8d1c35782e441fb.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d503b15a-da9c-11ed-b0bc-93fd87ba2eb1/image/b8d1c35782e441fb.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>キングオブコントの結果はまだ言えない。言えることといえば・・・。
 </itunes:subtitle>
       <itunes:summary>キングオブコントの結果はまだ言えない。言えることといえば・・・。
@@ -6196,7 +6213,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 29 Aug 2020 19:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d52b9602-da9c-11ed-b0bc-f3e1532a2522/image/b5b0b95f66c9d528.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d52b9602-da9c-11ed-b0bc-f3e1532a2522/image/b5b0b95f66c9d528.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>「クズ芸人川柳」放送にのせるのがこわかった真のクズ芸人、ホタテーズ後藤さんとTEL。自己責任でお聴きください。クレームは受け付けません。全部冗談ですので・・・。ゲスト：岡野陽一
 </itunes:subtitle>
       <itunes:summary>「クズ芸人川柳」放送にのせるのがこわかった真のクズ芸人、ホタテーズ後藤さんとTEL。自己責任でお聴きください。クレームは受け付けません。全部冗談ですので・・・。ゲスト：岡野陽一
@@ -6218,7 +6235,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sun, 23 Aug 2020 10:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d556dbb4-da9c-11ed-b0bc-67be444b7c33/image/fe72daa028eef90f.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d556dbb4-da9c-11ed-b0bc-67be444b7c33/image/fe72daa028eef90f.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>本編に入りきらなかった「サラリーマンじゃない人川柳」を紹介。ゲスト：岡野陽一／お金を貸してくれそうな有名人は？
 </itunes:subtitle>
       <itunes:summary>本編に入りきらなかった「サラリーマンじゃない人川柳」を紹介。ゲスト：岡野陽一／お金を貸してくれそうな有名人は？
@@ -6240,7 +6257,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 17 Aug 2020 08:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d597b940-da9c-11ed-b0bc-9f4227b2460c/image/5550582492fc3f58.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d597b940-da9c-11ed-b0bc-9f4227b2460c/image/5550582492fc3f58.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>もぐらの足の臭いに変化／オススメダイエット法／カーラジオ
 </itunes:subtitle>
       <itunes:summary>もぐらの足の臭いに変化／オススメダイエット法／カーラジオ
@@ -6262,7 +6279,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 08 Aug 2020 19:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d5b4a924-da9c-11ed-b0bc-a37c8421d150/image/981466b8dd2bc9fc.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d5b4a924-da9c-11ed-b0bc-a37c8421d150/image/981466b8dd2bc9fc.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>カーラジオという文化について
 </itunes:subtitle>
       <itunes:summary>カーラジオという文化について
@@ -6284,7 +6301,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 01 Aug 2020 19:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d5f780fa-da9c-11ed-b0bc-87fbece4c2f0/image/fd32ee6fbdab530f.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d5f780fa-da9c-11ed-b0bc-87fbece4c2f0/image/fd32ee6fbdab530f.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>水川かたまり３０歳の誕生日に行う予定だった「レインボー池田とのインスタライブ」。しかし、誕生日当日行われることはなく…。事の真相は？
 </itunes:subtitle>
       <itunes:summary>水川かたまり３０歳の誕生日に行う予定だった「レインボー池田とのインスタライブ」。しかし、誕生日当日行われることはなく…。事の真相は？
@@ -6306,7 +6323,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 25 Jul 2020 19:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d62293f8-da9c-11ed-b0bc-e38abbc478fe/image/fb5e9eaae95144e7.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d62293f8-da9c-11ed-b0bc-e38abbc478fe/image/fb5e9eaae95144e7.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>タバコを我慢できないヤニカス芸人とヤニカス作家。一回の収録に何度も喫煙タイムを設けないと文句が止まりません。この日は、ＯＡ当日の収録。放送まで時間がないのに・・・・。
 </itunes:subtitle>
       <itunes:summary>タバコを我慢できないヤニカス芸人とヤニカス作家。一回の収録に何度も喫煙タイムを設けないと文句が止まりません。この日は、ＯＡ当日の収録。放送まで時間がないのに・・・・。
@@ -6328,7 +6345,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sun, 19 Jul 2020 15:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d63b52b2-da9c-11ed-b0bc-13f2d131211d/image/055a985326a33ba3.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d63b52b2-da9c-11ed-b0bc-13f2d131211d/image/055a985326a33ba3.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>「アポなし電話」なのに、アポを取っていたことが発覚したかたまり。リスナーから募集した「罰」を紹介していきます。まさかの罰に決定です。
 </itunes:subtitle>
       <itunes:summary>「アポなし電話」なのに、アポを取っていたことが発覚したかたまり。リスナーから募集した「罰」を紹介していきます。まさかの罰に決定です。
@@ -6350,7 +6367,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Thu, 16 Jul 2020 07:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d6674818-da9c-11ed-b0bc-97207a6a31b7/image/7f1e065b3dd31039.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d6674818-da9c-11ed-b0bc-97207a6a31b7/image/7f1e065b3dd31039.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>配信でお届けできなかったもぐら作のエッチめ小説を朗読。そこから、もぐらの不満が爆発します。
 </itunes:subtitle>
       <itunes:summary>配信でお届けできなかったもぐら作のエッチめ小説を朗読。そこから、もぐらの不満が爆発します。
@@ -6372,7 +6389,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Wed, 08 Jul 2020 07:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d692dd84-da9c-11ed-b0bc-4bad4908fe02/image/3e28472d9ec2dcb2.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d692dd84-da9c-11ed-b0bc-4bad4908fe02/image/3e28472d9ec2dcb2.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>あまりにも内容がなかったのでＯＰを録りなおした今回。ボツになったＯＰトークをクラウドで流します／コーナー「Ｉ”ｓをキミも…」
 </itunes:subtitle>
       <itunes:summary>あまりにも内容がなかったのでＯＰを録りなおした今回。ボツになったＯＰトークをクラウドで流します／コーナー「Ｉ”ｓをキミも…」
@@ -6394,7 +6411,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sun, 28 Jun 2020 12:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d6d417cc-da9c-11ed-b0bc-2b0d29f682ed/image/ece3d70638f4bc67.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d6d417cc-da9c-11ed-b0bc-2b0d29f682ed/image/ece3d70638f4bc67.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>もぐら新居に鬼越トマホークの坂井さんが来ました／「Ｉ"ｓをキミも…」
 </itunes:subtitle>
       <itunes:summary>もぐら新居に鬼越トマホークの坂井さんが来ました／「Ｉ"ｓをキミも…」
@@ -6416,7 +6433,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 22 Jun 2020 14:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d6ff32ae-da9c-11ed-b0bc-f7cc938c7860/image/c650150adf78531a.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d6ff32ae-da9c-11ed-b0bc-f7cc938c7860/image/c650150adf78531a.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>コーナー「Ｉ"sをキミも…」／「侵入者のコーナー」
 </itunes:subtitle>
       <itunes:summary>コーナー「Ｉ"sをキミも…」／「侵入者のコーナー」
@@ -6438,7 +6455,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sun, 14 Jun 2020 13:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d714aa26-da9c-11ed-b0bc-030566fca715/image/6c7f9f73f54a554c.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d714aa26-da9c-11ed-b0bc-030566fca715/image/6c7f9f73f54a554c.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>コーナー「I"sをキミも…」始動。漫画の名シーンを再現。／もぐら家に潜む謎の生態を暴け！「侵入者のコーナー」
 </itunes:subtitle>
       <itunes:summary>コーナー「I"sをキミも…」始動。漫画の名シーンを再現。／もぐら家に潜む謎の生態を暴け！「侵入者のコーナー」
@@ -6460,7 +6477,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 06 Jun 2020 21:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d756f7e6-da9c-11ed-b0bc-6385f16f9dfb/image/1a0b0648830c72d1.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d756f7e6-da9c-11ed-b0bc-6385f16f9dfb/image/1a0b0648830c72d1.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>先週の企画「Ｉ”sをキミに…」の反響がすごいです。伊織ちゃんの声が届きました。
 </itunes:subtitle>
       <itunes:summary>先週の企画「Ｉ”sをキミに…」の反響がすごいです。伊織ちゃんの声が届きました。
@@ -6497,7 +6514,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 23 May 2020 19:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d76d0450-da9c-11ed-b0bc-3f48bd3004f2/image/06efad73993a5c4b.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d76d0450-da9c-11ed-b0bc-3f48bd3004f2/image/06efad73993a5c4b.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>もぐらの家に謎の虫が侵入？虫刺されがひどいそうです。そして、今回も気になるメールに電話してみました。
 </itunes:subtitle>
       <itunes:summary>もぐらの家に謎の虫が侵入？虫刺されがひどいそうです。そして、今回も気になるメールに電話してみました。
@@ -6549,7 +6566,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 09 May 2020 19:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d7820652-da9c-11ed-b0bc-9f5c212ea3fb/image/4d43a21a200bf490.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d7820652-da9c-11ed-b0bc-9f5c212ea3fb/image/4d43a21a200bf490.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>高校の新しいクラスでの自己紹介。そこに空気階段が介入してみたところ・・・。
 </itunes:subtitle>
       <itunes:summary>高校の新しいクラスでの自己紹介。そこに空気階段が介入してみたところ・・・。
@@ -6571,7 +6588,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 02 May 2020 19:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d797f70a-da9c-11ed-b0bc-bfedc2330140/image/4dfa1294ea0428b1.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d797f70a-da9c-11ed-b0bc-bfedc2330140/image/4dfa1294ea0428b1.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>かたまりが最近見た海外ドキュメンタリー「THE NAKED」の話。
 </itunes:subtitle>
       <itunes:summary>かたまりが最近見た海外ドキュメンタリー「THE NAKED」の話。
@@ -6624,7 +6641,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sun, 26 Apr 2020 10:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d7da4740-da9c-11ed-b0bc-273d90ac9a4c/image/f0061713aa90039a.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d7da4740-da9c-11ed-b0bc-273d90ac9a4c/image/f0061713aa90039a.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>まもなく２本退場するかもしれません。もぐらの口内問題。
 </itunes:subtitle>
       <itunes:summary>まもなく２本退場するかもしれません。もぐらの口内問題。
@@ -6781,7 +6798,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Wed, 05 Feb 2020 10:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d81bf4ce-da9c-11ed-b0bc-57466ac0aec1/image/4fcbdef9cfac019c.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d81bf4ce-da9c-11ed-b0bc-57466ac0aec1/image/4fcbdef9cfac019c.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>本編に続き、キタノ映画みたいな話をご紹介します。
 </itunes:subtitle>
       <itunes:summary>本編に続き、キタノ映画みたいな話をご紹介します。
@@ -6803,7 +6820,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Fri, 24 Jan 2020 16:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d8324eea-da9c-11ed-b0bc-532308e610b7/image/17704f46e2c8be07.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d8324eea-da9c-11ed-b0bc-532308e610b7/image/17704f46e2c8be07.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>新婚のかたまり。２人で暮らす部屋に引っ越す準備をはじめました。
 </itunes:subtitle>
       <itunes:summary>新婚のかたまり。２人で暮らす部屋に引っ越す準備をはじめました。
@@ -6841,7 +6858,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Fri, 17 Jan 2020 13:46:03 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d84901c6-da9c-11ed-b0bc-f39b694ff9a3/image/151698a17e2c627b.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d84901c6-da9c-11ed-b0bc-f39b694ff9a3/image/151698a17e2c627b.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;かたまりが「大々的に発表するのが恥ずかしい」とか言い出したので、配信アプリでこっそり入籍を発表しました。その音声をノーカットでアップします。正直面白くないので、物好きの方はどうぞ。&lt;/p&gt;
 </itunes:subtitle>
       <itunes:summary>かたまりが「大々的に発表するのが恥ずかしい」とか言い出したので、配信アプリでこっそり入籍を発表しました。その音声をノーカットでアップします。正直面白くないので、物好きの方はどうぞ。
@@ -6879,7 +6896,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Fri, 03 Jan 2020 18:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d85fad36-da9c-11ed-b0bc-d741ac57d56b/image/2fe6ac3ddc0b9b75.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d85fad36-da9c-11ed-b0bc-d741ac57d56b/image/2fe6ac3ddc0b9b75.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>あのQuick Japanに、踊り場を特集して頂きました！
 </itunes:subtitle>
       <itunes:summary>あのQuick Japanに、踊り場を特集して頂きました！
@@ -6931,7 +6948,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sun, 17 Nov 2019 00:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d88aa414-da9c-11ed-b0bc-3fdd5f6d24be/image/1b00f0820b26f1f4.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d88aa414-da9c-11ed-b0bc-3fdd5f6d24be/image/1b00f0820b26f1f4.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>慣れないドラマの現場にアタフタした２人。ド緊張だったけど、やっぱりどこか嬉しそうです。
 </itunes:subtitle>
       <itunes:summary>慣れないドラマの現場にアタフタした２人。ド緊張だったけど、やっぱりどこか嬉しそうです。
@@ -6983,7 +7000,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 28 Sep 2019 03:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d8caff5a-da9c-11ed-b0bc-77c7c2b7b67d/image/82143f24a6e0370f.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d8caff5a-da9c-11ed-b0bc-77c7c2b7b67d/image/82143f24a6e0370f.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>クソ言い訳ガリガリサイコパスマザコンカレー号泣クソ野郎こと水川かたまり。また自分が言ったことを無かったことにしてきました。最後のチャンスです。
 </itunes:subtitle>
       <itunes:summary>クソ言い訳ガリガリサイコパスマザコンカレー号泣クソ野郎こと水川かたまり。また自分が言ったことを無かったことにしてきました。最後のチャンスです。
@@ -7020,7 +7037,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Fri, 13 Sep 2019 16:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d8e11b5a-da9c-11ed-b0bc-67a06deb0e30/image/f79e858aef9dc694.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d8e11b5a-da9c-11ed-b0bc-67a06deb0e30/image/f79e858aef9dc694.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>AbemaTVで放送中の「裏かみひとえ」に大抜擢！
 </itunes:subtitle>
       <itunes:summary>AbemaTVで放送中の「裏かみひとえ」に大抜擢！
@@ -7072,7 +7089,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Fri, 12 Jul 2019 17:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d94b18ac-da9c-11ed-b0bc-6f253829f9c4/image/1bc3cb06398b027e.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d94b18ac-da9c-11ed-b0bc-6f253829f9c4/image/1bc3cb06398b027e.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>もぐらの甥っ子が短冊に書いた願い事に涙が止まらない。
 </itunes:subtitle>
       <itunes:summary>もぐらの甥っ子が短冊に書いた願い事に涙が止まらない。
@@ -7094,7 +7111,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 29 Jun 2019 10:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d9790136-da9c-11ed-b0bc-ebf2f7ab1adc/image/3849821a0b555eac.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d9790136-da9c-11ed-b0bc-ebf2f7ab1adc/image/3849821a0b555eac.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>スタジオには過去最悪の空気が流れていました。
 </itunes:subtitle>
       <itunes:summary>スタジオには過去最悪の空気が流れていました。
@@ -7131,7 +7148,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 15 Jun 2019 08:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d98e61a2-da9c-11ed-b0bc-438610d40d76/image/9ca890daa7bd7ff2.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d98e61a2-da9c-11ed-b0bc-438610d40d76/image/9ca890daa7bd7ff2.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>数週前に流れてしまった幻の新コーナーがありました。
 </itunes:subtitle>
       <itunes:summary>数週前に流れてしまった幻の新コーナーがありました。
@@ -7153,7 +7170,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Fri, 17 May 2019 16:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d9bc7e16-da9c-11ed-b0bc-c779552b7a63/image/37a1df6d130fc063.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d9bc7e16-da9c-11ed-b0bc-c779552b7a63/image/37a1df6d130fc063.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>テレ東佐久間Ｐが「空気階段に注目している」って言ってるの聞きました。コント番組出してくれますよね？
 </itunes:subtitle>
       <itunes:summary>テレ東佐久間Ｐが「空気階段に注目している」って言ってるの聞きました。コント番組出してくれますよね？
@@ -7176,7 +7193,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 04 May 2019 10:43:40 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d9ec04a6-da9c-11ed-b0bc-735f42bed186/image/151698a17e2c627b.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d9ec04a6-da9c-11ed-b0bc-735f42bed186/image/151698a17e2c627b.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;単独ライブの衣装を発注しようとしたけどサイズがない問題。&lt;/p&gt;
 </itunes:subtitle>
       <itunes:summary>単独ライブの衣装を発注しようとしたけどサイズがない問題。
@@ -7200,7 +7217,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 27 Apr 2019 10:32:33 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/da17c87a-da9c-11ed-b0bc-1f223e513d20/image/151698a17e2c627b.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/da17c87a-da9c-11ed-b0bc-1f223e513d20/image/151698a17e2c627b.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;足用せっけんで臭いが消えることがわかった本編。これからは誰がもぐらの足を洗うのか問題。&lt;/p&gt;
 </itunes:subtitle>
       <itunes:summary>足用せっけんで臭いが消えることがわかった本編。これからは誰がもぐらの足を洗うのか問題。
@@ -7223,7 +7240,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 20 Apr 2019 03:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/da42b238-da9c-11ed-b0bc-6b06f22763ae/image/499df867e79b29a4.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/da42b238-da9c-11ed-b0bc-6b06f22763ae/image/499df867e79b29a4.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>ボケのチャンスを逃しがちな鈴木もぐら。なぜボケないのか？
 </itunes:subtitle>
       <itunes:summary>ボケのチャンスを逃しがちな鈴木もぐら。なぜボケないのか？
@@ -7246,7 +7263,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 13 Apr 2019 10:22:32 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/da6ff180-da9c-11ed-b0bc-a3627d975c00/image/151698a17e2c627b.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/da6ff180-da9c-11ed-b0bc-a3627d975c00/image/151698a17e2c627b.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;反響が多かった先週の「駆け抜けてもぐら」。感想メールをご紹介します。&lt;/p&gt;
 </itunes:subtitle>
       <itunes:summary>反響が多かった先週の「駆け抜けてもぐら」。感想メールをご紹介します。
@@ -7270,7 +7287,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 06 Apr 2019 10:20:41 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/daa05bea-da9c-11ed-b0bc-1bb7194791fb/image/151698a17e2c627b.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/daa05bea-da9c-11ed-b0bc-1bb7194791fb/image/151698a17e2c627b.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;新元号発表の時、鈴木家はお祭りさわぎ？&lt;/p&gt;
 </itunes:subtitle>
       <itunes:summary>新元号発表の時、鈴木家はお祭りさわぎ？
@@ -7294,7 +7311,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Wed, 03 Apr 2019 10:18:46 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/dab86686-da9c-11ed-b0bc-175b51729cb4/image/151698a17e2c627b.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/dab86686-da9c-11ed-b0bc-175b51729cb4/image/151698a17e2c627b.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;オンバト復活ＳＰに出演した空気階段。２人の親族はどう見たのでしょうか？&lt;/p&gt;
 </itunes:subtitle>
       <itunes:summary>オンバト復活ＳＰに出演した空気階段。２人の親族はどう見たのでしょうか？
@@ -7318,7 +7335,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 23 Mar 2019 10:16:51 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/daf8816c-da9c-11ed-b0bc-5700c1e0021f/image/151698a17e2c627b.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/daf8816c-da9c-11ed-b0bc-5700c1e0021f/image/151698a17e2c627b.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;巨人大鵬たまご焼き。もぐら母ちゃん貴乃花。&lt;/p&gt;
 </itunes:subtitle>
       <itunes:summary>巨人大鵬たまご焼き。もぐら母ちゃん貴乃花。
@@ -7342,7 +7359,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 16 Mar 2019 09:46:07 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/db235626-da9c-11ed-b0bc-cfa6f510574a/image/151698a17e2c627b.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/db235626-da9c-11ed-b0bc-cfa6f510574a/image/151698a17e2c627b.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;ピン芸人の頂点を決める大会で、笑いではなく悲鳴が起きた岡野さん。なぜそんなことになってしまったのか？&lt;/p&gt;
 </itunes:subtitle>
       <itunes:summary>ピン芸人の頂点を決める大会で、笑いではなく悲鳴が起きた岡野さん。なぜそんなことになってしまったのか？
@@ -7366,7 +7383,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Wed, 13 Mar 2019 09:43:55 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/db4eed9a-da9c-11ed-b0bc-7bc6252cb5f1/image/151698a17e2c627b.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/db4eed9a-da9c-11ed-b0bc-7bc6252cb5f1/image/151698a17e2c627b.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;スタジオの使用時間が過ぎてしまい、アフタートークが録れない。そうだ喫煙所があった。&lt;/p&gt;
 </itunes:subtitle>
       <itunes:summary>スタジオの使用時間が過ぎてしまい、アフタートークが録れない。そうだ喫煙所があった。
@@ -7390,7 +7407,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Fri, 01 Mar 2019 15:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/db7b46b0-da9c-11ed-b0bc-b716998ea0e8/image/151698a17e2c627b.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/db7b46b0-da9c-11ed-b0bc-b716998ea0e8/image/151698a17e2c627b.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;ワイプのリアクションが出来ない水川かたまり。本格的に悩んでます。「こいつ若ぇなぁ~」という気持ちで聴いてあげて下さい。&lt;/p&gt;
 </itunes:subtitle>
       <itunes:summary>ワイプのリアクションが出来ない水川かたまり。本格的に悩んでます。「こいつ若ぇなぁ~」という気持ちで聴いてあげて下さい。
@@ -7413,7 +7430,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Fri, 22 Feb 2019 16:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/dba634ce-da9c-11ed-b0bc-73e5e315c8f0/image/5c8640210eac1619.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/dba634ce-da9c-11ed-b0bc-73e5e315c8f0/image/5c8640210eac1619.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>もぐらの元同僚・歌舞伎町のナベくんを探しに行きました。そして先日、松屋でもぐらに出くわしたリスナーへメッセージです。
 </itunes:subtitle>
       <itunes:summary>もぐらの元同僚・歌舞伎町のナベくんを探しに行きました。そして先日、松屋でもぐらに出くわしたリスナーへメッセージです。
@@ -7435,7 +7452,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 16 Feb 2019 03:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/dbcfd04a-da9c-11ed-b0bc-9f007a861ef4/image/23149fe24c1506a9.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/dbcfd04a-da9c-11ed-b0bc-9f007a861ef4/image/23149fe24c1506a9.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>もぐらの歌舞伎町時代の元同僚・ナベくん。なぜ、彼は歯を入れないのか・・・。
 </itunes:subtitle>
       <itunes:summary>もぐらの歌舞伎町時代の元同僚・ナベくん。なぜ、彼は歯を入れないのか・・・。
@@ -7458,7 +7475,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 09 Feb 2019 09:23:59 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/dbfabbe8-da9c-11ed-b0bc-771e3859b6e5/image/151698a17e2c627b.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/dbfabbe8-da9c-11ed-b0bc-771e3859b6e5/image/151698a17e2c627b.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;お笑い芸人のスタンスとして「オラオラ系」で行きたい水川かたまり君。しかし、もぐらは「伝説の将棋棋士・升田幸三」の教えを例に出します。&lt;/p&gt;
 </itunes:subtitle>
       <itunes:summary>お笑い芸人のスタンスとして「オラオラ系」で行きたい水川かたまり君。しかし、もぐらは「伝説の将棋棋士・升田幸三」の教えを例に出します。
@@ -7482,7 +7499,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 02 Feb 2019 09:22:30 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/dc235d1e-da9c-11ed-b0bc-cf3282919aed/image/151698a17e2c627b.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/dc235d1e-da9c-11ed-b0bc-cf3282919aed/image/151698a17e2c627b.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;ＢＬの危険を感じて、カレーを食べなかったもぐら。アフタートークでいいから一口食べてほしいかたまり。&lt;/p&gt;
 </itunes:subtitle>
       <itunes:summary>ＢＬの危険を感じて、カレーを食べなかったもぐら。アフタートークでいいから一口食べてほしいかたまり。
@@ -7506,7 +7523,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 26 Jan 2019 09:20:05 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/dc50ecfc-da9c-11ed-b0bc-07809e81a2df/image/151698a17e2c627b.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/dc50ecfc-da9c-11ed-b0bc-07809e81a2df/image/151698a17e2c627b.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;もぐらが、キャバクラのバイトを始めました。&lt;/p&gt;
 </itunes:subtitle>
       <itunes:summary>もぐらが、キャバクラのバイトを始めました。
@@ -7530,7 +7547,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 19 Jan 2019 09:16:57 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/dc8113fa-da9c-11ed-b0bc-0728ee55dadc/image/151698a17e2c627b.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/dc8113fa-da9c-11ed-b0bc-0728ee55dadc/image/151698a17e2c627b.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;突如、終了せざるを得なくなってしまった「あんちゃん、あそぼ」。代わりの新コーナーどうしよう？&lt;/p&gt;
 </itunes:subtitle>
       <itunes:summary>突如、終了せざるを得なくなってしまった「あんちゃん、あそぼ」。代わりの新コーナーどうしよう？
@@ -7554,7 +7571,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 12 Jan 2019 09:14:51 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/dcb25406-da9c-11ed-b0bc-9b711cf2c400/image/151698a17e2c627b.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/dcb25406-da9c-11ed-b0bc-9b711cf2c400/image/151698a17e2c627b.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;渋谷∞ホール大晦日での出来事。&lt;/p&gt;
 </itunes:subtitle>
       <itunes:summary>渋谷∞ホール大晦日での出来事。
@@ -7578,7 +7595,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 05 Jan 2019 08:51:55 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/dce20002-da9c-11ed-b0bc-bf95cc628afe/image/151698a17e2c627b.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/dce20002-da9c-11ed-b0bc-bf95cc628afe/image/151698a17e2c627b.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;本編でお送りした「クズ新年会2019」。時間が足りなかったので、アフタートークでも「サラリーマンじゃない人川柳」を紹介。詠み手は、クズ界のHIKAKIN&amp;amp;SEIKINこと、鈴木もぐら&amp;amp;岡野陽一です。&lt;/p&gt;
 </itunes:subtitle>
       <itunes:summary>本編でお送りした「クズ新年会2019」。時間が足りなかったので、アフタートークでも「サラリーマンじゃない人川柳」を紹介。詠み手は、クズ界のHIKAKIN&amp;SEIKINこと、鈴木もぐら&amp;岡野陽一です。
@@ -7602,7 +7619,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 29 Dec 2018 08:49:32 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/dd115cb2-da9c-11ed-b0bc-83fbc66af2d9/image/151698a17e2c627b.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/dd115cb2-da9c-11ed-b0bc-83fbc66af2d9/image/151698a17e2c627b.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;ゲストの岡野陽一さんとお送りした「踊り場アワード２０１８」。選考委員のミスにより、優秀賞がもう一つあったことが発覚しました。&lt;/p&gt;
 </itunes:subtitle>
       <itunes:summary>ゲストの岡野陽一さんとお送りした「踊り場アワード２０１８」。選考委員のミスにより、優秀賞がもう一つあったことが発覚しました。
@@ -7626,7 +7643,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Fri, 21 Dec 2018 08:48:24 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/dd28bee8-da9c-11ed-b0bc-3748eb3262d8/image/151698a17e2c627b.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/dd28bee8-da9c-11ed-b0bc-3748eb3262d8/image/151698a17e2c627b.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>&lt;p&gt;奥さんと約束していた「禁煙」を破ってしまったもぐら。彼はなぜ犯行に及んでしまったのか？&lt;/p&gt;
 </itunes:subtitle>
       <itunes:summary>奥さんと約束していた「禁煙」を破ってしまったもぐら。彼はなぜ犯行に及んでしまったのか？
@@ -7649,7 +7666,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 15 Dec 2018 03:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/dd583cf4-da9c-11ed-b0bc-37e2bd0a663f/image/60ef8bfeb7a1445c.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/dd583cf4-da9c-11ed-b0bc-37e2bd0a663f/image/60ef8bfeb7a1445c.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>生放送終了後のアフタートーク。単独ＬＩＶＥのタイトルは本当に決定でいいのかどうか問題。
 </itunes:subtitle>
       <itunes:summary>生放送終了後のアフタートーク。単独ＬＩＶＥのタイトルは本当に決定でいいのかどうか問題。
@@ -7671,7 +7688,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 10 Dec 2018 03:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/dd89e268-da9c-11ed-b0bc-633ec6401dd5/image/52a07fefa3a34e46.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/dd89e268-da9c-11ed-b0bc-633ec6401dd5/image/52a07fefa3a34e46.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>空気階段の同期・侍スライスがM-1敗者復活に出演。その姿に感動したようです。
 </itunes:subtitle>
       <itunes:summary>空気階段の同期・侍スライスがM-1敗者復活に出演。その姿に感動したようです。
@@ -7693,7 +7710,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 01 Dec 2018 03:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/ddba2306-da9c-11ed-b0bc-6b53a7b55c18/image/7acae2fef7f81d54.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/ddba2306-da9c-11ed-b0bc-6b53a7b55c18/image/7acae2fef7f81d54.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>グラビアアイドル・永井すみれさん。母親が１８歳と再婚したそうで・・・、つまり年下のお父さんが出来たそうです。
 </itunes:subtitle>
       <itunes:summary>グラビアアイドル・永井すみれさん。母親が１８歳と再婚したそうで・・・、つまり年下のお父さんが出来たそうです。
@@ -7715,7 +7732,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sun, 25 Nov 2018 15:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/ddeb0098-da9c-11ed-b0bc-5f75e10cd8a9/image/7ca349c12711f78c.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/ddeb0098-da9c-11ed-b0bc-5f75e10cd8a9/image/7ca349c12711f78c.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>来週の踊り場は１時間に拡大！「恋愛と向き合おうＳＰ」は果たしてうまくいくのか？
 </itunes:subtitle>
       <itunes:summary>来週の踊り場は１時間に拡大！「恋愛と向き合おうＳＰ」は果たしてうまくいくのか？
@@ -7737,7 +7754,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 17 Nov 2018 03:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/de1d6e3e-da9c-11ed-b0bc-df896d791346/image/18e776931194bcb7.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/de1d6e3e-da9c-11ed-b0bc-df896d791346/image/18e776931194bcb7.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>かたまりの咳が止まりません。
 </itunes:subtitle>
       <itunes:summary>かたまりの咳が止まりません。
@@ -7759,7 +7776,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 10 Nov 2018 03:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/de4f140c-da9c-11ed-b0bc-3fd9a6a0001f/image/14f47ce8bf43bf1d.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/de4f140c-da9c-11ed-b0bc-3fd9a6a0001f/image/14f47ce8bf43bf1d.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>ラジフェスでたくさんのリスナーと接したもぐら。かたまりが懸念していたように、兄貴感を出していた疑惑があります。
 </itunes:subtitle>
       <itunes:summary>ラジフェスでたくさんのリスナーと接したもぐら。かたまりが懸念していたように、兄貴感を出していた疑惑があります。
@@ -7781,7 +7798,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Mon, 05 Nov 2018 03:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/de7ec350-da9c-11ed-b0bc-d7a7578ee393/image/bb5ec8350a16e720.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/de7ec350-da9c-11ed-b0bc-d7a7578ee393/image/bb5ec8350a16e720.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>同棲していた彼女にフラれ、済む場所がなくなった水川かたまり。ようやく住む場所が見つかりました。
 </itunes:subtitle>
       <itunes:summary>同棲していた彼女にフラれ、済む場所がなくなった水川かたまり。ようやく住む場所が見つかりました。
@@ -7803,7 +7820,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 27 Oct 2018 03:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/deaf7284-da9c-11ed-b0bc-6f45ddc705ab/image/73d17eacea96c964.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/deaf7284-da9c-11ed-b0bc-6f45ddc705ab/image/73d17eacea96c964.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>エンディングで嗚咽した水川かたまり。収録終了10秒後にアフタートークを録りました。
 </itunes:subtitle>
       <itunes:summary>エンディングで嗚咽した水川かたまり。収録終了10秒後にアフタートークを録りました。
@@ -7825,7 +7842,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Wed, 17 Oct 2018 03:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/dedf78ee-da9c-11ed-b0bc-f704cc8cb877/image/d47e165f946f726f.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/dedf78ee-da9c-11ed-b0bc-f704cc8cb877/image/d47e165f946f726f.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>号泣プロポーズを終えた水川かたまり。今の心境は？
 </itunes:subtitle>
       <itunes:summary>号泣プロポーズを終えた水川かたまり。今の心境は？
@@ -7847,7 +7864,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 06 Oct 2018 03:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/df108bf0-da9c-11ed-b0bc-b7da096ad8a5/image/1281e18b4d006fb6.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/df108bf0-da9c-11ed-b0bc-b7da096ad8a5/image/1281e18b4d006fb6.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>収録後、またヒートアップしたご祝儀問題／本編では抑えていたもぐらが不満爆発
 </itunes:subtitle>
       <itunes:summary>収録後、またヒートアップしたご祝儀問題／本編では抑えていたもぐらが不満爆発
@@ -7869,7 +7886,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Wed, 03 Oct 2018 03:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/df295bc6-da9c-11ed-b0bc-e75f65b4d22c/image/4be471dd865781b3.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/df295bc6-da9c-11ed-b0bc-e75f65b4d22c/image/4be471dd865781b3.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>コンビ時代に２回ファイナリストになっている岡野さんに、キングオブコントについて聞いてみました。
 </itunes:subtitle>
       <itunes:summary>コンビ時代に２回ファイナリストになっている岡野さんに、キングオブコントについて聞いてみました。
@@ -7891,7 +7908,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Tue, 25 Sep 2018 15:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/df59b0f0-da9c-11ed-b0bc-83718ec5b795/image/d0aeac836400f66b.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/df59b0f0-da9c-11ed-b0bc-83718ec5b795/image/d0aeac836400f66b.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>もうすぐ子供が生まれるので、いろんなバイトに手を出している鈴木もぐら。次にしたのは…
 </itunes:subtitle>
       <itunes:summary>もうすぐ子供が生まれるので、いろんなバイトに手を出している鈴木もぐら。次にしたのは…
@@ -7913,7 +7930,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Tue, 18 Sep 2018 15:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/df89798e-da9c-11ed-b0bc-0bbe35198747/image/0da45bbf5e84ca22.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/df89798e-da9c-11ed-b0bc-0bbe35198747/image/0da45bbf5e84ca22.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>３０年間の素人童貞期間を終えてから１年、スピード入籍をした鈴木もぐら。果たして今の心境は？
 </itunes:subtitle>
       <itunes:summary>３０年間の素人童貞期間を終えてから１年、スピード入籍をした鈴木もぐら。果たして今の心境は？
@@ -7935,7 +7952,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 16 Jun 2018 15:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/e116ab46-da9c-11ed-b0bc-6f7976f48283/image/18b46a14dd7e22b9.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/e116ab46-da9c-11ed-b0bc-6f7976f48283/image/18b46a14dd7e22b9.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>「もぐらの結婚を考える」生放送を終えた後、たまたまいたJUNK宮嵜Ｐとさらに考える回。※本編は録り忘れました。
 </itunes:subtitle>
       <itunes:summary>「もぐらの結婚を考える」生放送を終えた後、たまたまいたJUNK宮嵜Ｐとさらに考える回。※本編は録り忘れました。
@@ -7957,7 +7974,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <pubDate>Sat, 10 Dec 2016 15:00:00 -0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>TBS RADIO</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/e4da099e-da9c-11ed-b0bc-d7ea58669f4f/image/2814787c34cb29e6.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/e4da099e-da9c-11ed-b0bc-d7ea58669f4f/image/2814787c34cb29e6.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>「マイナビラフターナイト第２回チャンピオンライブ」優勝特典。ラジオ初挑戦の空気階段のによる２時間の冠特番／サラリーマンじゃない人の声／怒りもぐら／新作ラジオコント
 </itunes:subtitle>
       <itunes:summary>「マイナビラフターナイト第２回チャンピオンライブ」優勝特典。ラジオ初挑戦の空気階段のによる２時間の冠特番／サラリーマンじゃない人の声／怒りもぐら／新作ラジオコント
